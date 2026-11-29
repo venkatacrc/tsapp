@@ -7,9 +7,19 @@ struct ScriptPrefs {
     var iast = false
     var scale = 1.0
 
-    /// Text in the chosen script. `[[…]]` marks text that stays as written.
-    func st(_ text: String, lit: Bool = false) -> String {
+    /// A quoted sūtra followed by its Aṣṭādhyāyī number, e.g. "इको यणचि (6.1.77)".
+    private static let sutraRef = try! NSRegularExpression(
+        pattern: "([\\u0900-\\u097F][\\u0900-\\u097F\\u200C\\u200D ]*[\\u0900-\\u097F])(\\*\\*)?\\s*\\((\\d{1,2}\\.\\d\\.\\d{1,3})\\)")
+
+    /// Text in the chosen script. `[[…]]` marks text that stays as written. In Telugu script,
+    /// quoted sūtras also keep their Devanagari: "ఇకో యణచి (इको यणचि, 6.1.77)".
+    func st(_ text: String, lit: Bool = false, sutras: Bool = true) -> String {
         if lit { return text.replacingOccurrences(of: "[[", with: "").replacingOccurrences(of: "]]", with: "") }
+        var text = text
+        if sutras && telugu {
+            text = Self.sutraRef.stringByReplacingMatches(
+                in: text, range: NSRange(text.startIndex..., in: text), withTemplate: "$1$2 ([[$1]], $3)")
+        }
         var out = ""
         var rest = Substring(text)
         while let open = rest.range(of: "[["), let close = rest.range(of: "]]", range: open.upperBound..<rest.endIndex) {

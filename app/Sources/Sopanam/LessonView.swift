@@ -144,6 +144,12 @@ struct TipView: View {
         }
     }
 
+    /// The title of a sūtra tip, when it is the sūtra itself rather than English.
+    private var sutraTitle: String? {
+        guard block.kind == "sutra", !block.literal, let title = block.title, Lipi.mostlySanskrit(title) else { return nil }
+        return title.replacingOccurrences(of: "[[", with: "").replacingOccurrences(of: "]]", with: "")
+    }
+
     var body: some View {
         let (label, color) = style
         HStack(spacing: 0) {
@@ -152,8 +158,22 @@ struct TipView: View {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text(label).font(script.font(11, .bold)).foregroundStyle(color)
                     if let title = block.title, !title.isEmpty {
-                        Text(md(script.st(title, lit: block.literal))).font(script.font(15, .bold))
+                        Text(md(script.st(title, lit: block.literal, sutras: sutraTitle == nil)))
+                            .font(script.font(15, .bold))
                     }
+                }
+                if let sutra = sutraTitle {
+                    VStack(alignment: .leading, spacing: 2) {
+                        if script.telugu {
+                            Text(sutra).font(script.font(15, .semibold))
+                        } else if script.secondary {
+                            Text(Lipi.devaToTelugu(sutra)).font(script.font(13)).foregroundStyle(.secondary)
+                        }
+                        if script.iast {
+                            Text(Lipi.devaToIast(sutra)).font(script.font(13).italic()).foregroundStyle(.secondary)
+                        }
+                    }
+                    .textSelection(.enabled)
                 }
                 ForEach(Array((block.paragraphs ?? []).enumerated()), id: \.offset) { _, p in
                     Text(md(script.st(p, lit: block.literal))).font(script.font(15)).lineSpacing(3)
