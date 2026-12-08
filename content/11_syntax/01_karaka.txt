@@ -15,6 +15,8 @@ The 6th case is **not** a kāraka: it expresses any other relation (षष्ठ
 
 > [memory] క-క-క-స-అ-అ :: Kartā, karma, karaṇa, sampradāna, apādāna, adhikaraṇa. One sentence with all six: रामः (1) वनात् (5) गृहम् (2) आगत्य हस्तेन (3) सीतायै (4) गृहे (7) पुष्पं ददाति. "రాముడు అడవి నుండి ఇంటికి వచ్చి చేతితో సీతకు ఇంట్లో పువ్వు ఇస్తాడు."
 
+> [english] Why Pāṇini separates "role" (kāraka) from "case" (vibhakti) :: Compare three English sentences describing the exact same event: (1) *"Rāma opened the door with a key."* (2) *"The door was opened by Rāma with a key."* (3) *"The key opened the door."* In English, the grammatical **subject** changed three times (*Rāma → the door → the key*), yet in reality **Rāma** is always the doer (**कर्ता**), **the door** is always the thing acted on (**कर्म**), and **the key** is always the tool (**करण**)! Pāṇini defines those real-world roles first, and then assigns the case endings (1st case for कर्ता in active, 3rd case for कर्ता in passive).
+
 ## Verbs that bend the defaults
 ### 2nd case
 | Rule | Sūtra | Example | Telugu |

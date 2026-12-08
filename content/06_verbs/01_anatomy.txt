@@ -11,7 +11,9 @@
 
 प्र + भू → भो (guṇa) → भव + अ + ति → **प्रभवति** "arises, prevails". Sahasranāmam 4 प्रभवः "origin" is a noun from the same root and prefix.
 
-> [telugu] Telugu ధాతువు :: Telugu grammar also speaks of ధాతువులు (చేయు, పోవు, ఇచ్చు) and adds tense and person suffixes: చేయు + చు + న్నా + ను. Sanskrit is similar in outline (root + stem sign + ending), but the ending fuses person, number and voice in one piece.
+> [telugu] What a "root" (ధాతువు) means in everyday Telugu :: Strip all tense and person tails off తింటున్నాను, తిన్నాను, తింటాను, తినాలి and the core action left is **తిను** ("eat"). That core action seed is what Sanskrit calls a **धातुः** (ధాతువు) — like **पठ्** ("read") or **भू** ("be"). Telugu stacks separate tense and person pieces onto it (తిను + టున్నా + ను); Sanskrit fuses person, number and voice into one ending.
+
+> [english] Active vs "Middle / Reflexive" (परस्मैपद vs आत्मनेपद) :: English mostly has active (*"he washes the pot"*) and passive (*"the pot is washed"*), plus reflexive phrases (*"he washes himself"*, *"he avails himself"*). Sanskrit's second set of active endings, **आत्मनेपद** ("word for oneself"), started out like that reflexive *"for one's own benefit"* (यजते *"sacrifices for himself"* vs यजति *"officiates for a client"*). In Classical Sanskrit most verbs simply stick to one set as their dictionary habit — e.g. **पठति** ("reads", always `-ति`) vs **लभते** ("gets") and **मन्यते** ("thinks", always `-ते`) — both translate into plain active English!
 
 ## Roots and the धातुपाठ
 Pāṇini's list of about 2,000 roots (धातुपाठ) gives each with its meaning in the locative: **भू सत्तायाम्** "bhū, in the sense of being", **गम्लृ गतौ** "gam, in going", **डुकृञ् करणे** "kṛ, in doing". The extra letters (लृ in गम्लृ, डु and ञ् in डुकृञ्) are markers (इत्) that tell grammarians how the root behaves. Bhaja Govindam 1 mocks the student who only memorises these: न हि न हि रक्षति डुकृञ्करणे "the rule 'ḍukṛñ karaṇe' will not save you".

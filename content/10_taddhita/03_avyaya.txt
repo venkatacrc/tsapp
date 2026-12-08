@@ -72,6 +72,8 @@ An avyaya does not change for gender, number or case (सदृशं त्र�
 
 > [compare] Telugu postpositions = Sanskrit indeclinables + case :: ఇంటి ముందు = गृहस्य अग्रे; చెట్టు కింద = वृक्षस्य अधः; ఊరి బయట = ग्रामात् बहिः; రామునితో = रामेण सह. Telugu puts the postposition after the oblique stem; Sanskrit puts the noun in a case and adds the indeclinable.
 
+> [english] English *pre*positions become Sanskrit *post*positions :: English puts *with, without, around, towards, outside, above, under* **before** the noun (*"**without** Rāma"*, *"**around** the village"*, *"**with** his son"*). Just like spoken Telugu (రాముడు **లేకుండా**, ఊరి **చుట్టూ**, కొడుకు**తో**), Sanskrit usually puts these words **after** the noun (रामं **विना**, ग्रामं **परितः**, पुत्रेण **सह**) — and likewise puts **च** (*and*), **वा** (*or*), **एव** (*only*) and **इव** (*like*) **after** the word they belong to.
+
 ## Interjections
 अहो (wonder), हा / हन्त (grief, also "come now!"), धिक् (shame), बत (alas), भोः (hey!), अये / अयि (oh), आः (anger), साधु (well done), ओम् (assent, the sacred syllable), स्वस्ति (may it be well).
 

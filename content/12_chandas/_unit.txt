@@ -1,2 +1,2 @@
 @title ఛందస్సు · Metre (छन्दः)
-@summary How Sanskrit verse is measured: laghu and guru, the eight gaṇas you know as యమాతారాజభానసలగం, the anuṣṭubh śloka of the Gītā, the triṣṭubh, the classical vṛttas of the stotras, and how they map to Telugu metres like శార్దూలం, మత్తేభం, ఉత్పలమాల.
+@summary How Sanskrit verse rhythm works (duration beats, not English stress): laghu (1 beat) and guru (2 beats), the 10-syllable యమాతారాజభానసలగం memory wheel taught from scratch, the anuṣṭubh śloka of the Gītā, the triṣṭubh, and the classical stotra metres.

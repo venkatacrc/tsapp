@@ -1,53 +1,62 @@
 @title పెద్ద చిత్రం · The big picture
-@summary Telugu glues suffixes on one after another; Sanskrit fuses meaning into a single ending. Parts of speech in both traditions, and the three facts that explain most differences.
+@summary English puts separate helper words in front; Telugu glues suffixes on one after another; Sanskrit fuses several meanings into one ending. Parts of speech explained with everyday examples, and the three facts that explain most differences.
 
-## అతుకు భాష, కలయిక భాష
-Telugu is **agglutinative** (అతుకు): each suffix does one job, and suffixes are stacked in a fixed order. Sanskrit is **fusional** (కలయిక): one ending carries several meanings at once.
+## Three ways to build a phrase: English, Telugu, Sanskrit
+Compare how the three languages pack the very same meaning:
+- **English** uses **separate helper words** (*to, in, the, did, not*) and strict word order.
+- **Spoken Telugu** is **agglutinative** (అతుకు): it glues suffixes onto the end of a word, one per job.
+- **Sanskrit** is **fusional** (కలయిక): a **single ending** carries case and number (or tense, person and number) all at once.
 
-| Meaning | Telugu (stacked) | Sanskrit (fused) |
+| English (helper words) | Spoken Telugu (stacked suffixes) | Sanskrit (one fused ending) |
 |---|---|---|
-| to the boys | బాలుర-కు (plural -ర + dative -కు) | बालेभ्यः (-एभ्यः = dative + plural at once) |
-| we went | వెళ్ళ్-ఆ-ము → వెళ్ళాము (past + 1st pl) | अगच्छाम (अ- past + -आम 1st pl) |
-| in the houses | ఇళ్ళ-లో (plural + locative) | गृहेषु (-एषु = locative + plural) |
-| they did not speak | మాట్లాడ-లేదు | न अवदन् (न + past + 3rd pl) |
+| to the boys | అబ్బాయిల-కు (అబ్బాయి + plural -ల + "to" -కు) | बालेभ्यः (-एभ्यः = "to/for" + plural at once) |
+| we went | వెళ్ళాము (వెళ్ళు + past -ఆ- + "we" -ము) | अगच्छाम (अ- past + -आम "we") |
+| in the houses | ఇళ్ళ-లో (ఇల్లు + plural + "in" -లో) | गृहेषु (-एषु = "in" + plural at once) |
+| they did not speak | మాట్లాడ-లేదు (verb + negative) | न अवदन् (न "not" + past 3rd pl.) |
 
-> [memory] Telugu builds, Sanskrit chooses :: In Telugu you **build** a word: stem + plural + case. In Sanskrit you **choose** the right ending from a table: रामेभ्यः is one block. That is why Sanskrit needs tables (శబ్దాలు, ధాతురూపాలు) and Telugu needs rules for joining.
+> [memory] English separates, Telugu stacks, Sanskrit chooses :: English puts *in + the + houses* as three words. Telugu **builds** one word piece by piece: ఇల్లు → ఇళ్ళు → ఇళ్ళలో. Sanskrit **chooses** one finished block from a table: गृहेषु. That is why Sanskrit learning centres on ending tables (శబ్దాలు for nouns, ధాతురూపాలు for verbs).
 
-## Parts of speech
-| Telugu (బాలవ్యాకరణం) | Sanskrit (Pāṇini, Yāska) | What it covers |
+## Parts of speech — with everyday examples
+You do not need formal grammar definitions; match each Sanskrit category to everyday English and spoken Telugu words:
+
+| Plain English (and Telugu term) | Sanskrit (Pāṇini) | Everyday examples |
 |---|---|---|
-| నామవాచకం / విశేష్యం | नाम (सुबन्त, takes सुप् endings) | nouns, pronouns, adjectives |
-| సర్వనామం | सर्वनाम (also सुबन्त) | pronouns: अस्मद्, युष्मद्, तद्, यद्, किम्, सर्व… |
-| విశేషణం | विशेषण (also सुबन्त) | adjectives agree with their noun |
-| క్రియ | आख्यात / तिङन्त (takes तिङ् endings) | finite verbs |
-| అవ్యయం | अव्यय / निपात | indeclinables: च, न, इति, एव, हि, तु |
-| ఉపసర్గ | उपसर्ग | verb prefixes: प्र, परा, सम्, अनु… |
-| కృదంతం | कृदन्त | participles, gerunds, infinitives |
+| Noun (నామవాచకం — naming word) | नाम (सुबन्त, takes सुप् case endings) | boy / అబ్బాయి / बालः; house / ఇల్లు / गृहम् |
+| Pronoun (సర్వనామం — stands for a noun) | सर्वनाम (also सुबन्त) | I, you, he, who / నేను, నువ్వు, అతడు / अहम्, त्वम्, सः, यः |
+| Adjective (విశేషణం — describes a noun) | विशेषण (also सुबन्त) | good, big / మంచి, పెద్ద / साधुः, विशालम् |
+| Finite verb (క్రియ — action with tense & person) | आख्यात / तिङन्त (takes तिङ् verb endings) | goes, went / వెళ్తున్నాడు, వెళ్ళాడు / गच्छति, अगच्छत् |
+| Indeclinable (అవ్యయం — never changes its ending) | अव्यय / निपात | and, not, also, only / ఇంకా, కాదు, కూడా / च, न, अपि, एव |
+| Verb prefix (ఉపసర్గ — attached before a root) | उपसर्ग | like English *in-, ex-, pro-, sub-* → प्र-, आ-, वि-, उप- |
+| Participle / infinitive (కృదంతం — verb turned into adj./adverb) | कृदन्त | *eaten, eating, having eaten, to eat* / తిన్న, తింటూ, తిని, తినడానికి / भुक्तः, खादन्, भुक्त्वा, भोक्तुम् |
 
 > [sutra] सुप्तिङन्तं पदम् (1.4.14) :: "A word (पद) is what ends in a सुप् or a तिङ् ending." Every Sanskrit word in a sentence is either a declined noun (सुबन्त) or a conjugated verb (तिङन्त), or an indeclinable (which grammar treats as having a zero ending). There are no bare stems in a sentence.
 
-> [telugu] Telugu too has two kinds of endings :: Telugu attaches విభక్తి ప్రత్యయాలు to nouns (డు, ని, చేత, కొఱకు…) and క్రియా ప్రత్యయాలు to verbs (-ను, -వు, -ఆడు…). The difference is that Telugu suffixes stack (రాముల-కు, పోతున్న-ాడు) while Sanskrit endings are single blocks.
+> [telugu] Two kinds of tails in spoken Telugu too :: Notice that in everyday Telugu you attach one set of tails to nouns (రాముడి-కి, ఇంటి-లో, కత్తి-తో) and a different set of tails to verbs (వెళ్ళా-ను, వెళ్ళా-వు, వెళ్ళా-డు). Sanskrit works the same way — सुप् endings go on nouns/adjectives, तिङ् endings go on verbs.
 
 ## Three facts that explain most differences
-1. **Word order is free in Sanskrit.** Because the ending shows the role, रामः रावणं हन्ति, रावणं रामः हन्ति and हन्ति रामः रावणम् all mean "Rāma kills Rāvaṇa". Telugu is fixed: subject–object–verb (రాముడు రావణుని చంపెను), with the verb at the end. In prose, Sanskrit also prefers subject–object–verb, so Telugu order is a good default.
-2. **Sanskrit marks gender, number and case on adjectives too.** Telugu adjectives do not change: మంచి బాలుడు, మంచి బాలిక, మంచి పిల్లలు. Sanskrit adjectives agree: सुन्दरः बालः, सुन्दरी बाला, सुन्दराः बालाः.
-3. **Sanskrit verbs do not show gender; Telugu verbs do.** వాడు వచ్చాడు, ఆమె వచ్చింది — the Telugu verb changes with the gender of the subject. Sanskrit says सः आगच्छत्, सा आगच्छत्: the same verb.
+1. **Word order is strict in English, verb-final in Telugu, and free in Sanskrit.** In English, *"Rāma kills Rāvaṇa"* and *"Rāvaṇa kills Rāma"* mean opposite things because **position** tells you who did it. In Sanskrit the **ending** carries the role (-ः = doer, -म् = object), so रामः रावणं हन्ति, रावणं रामः हन्ति and हन्ति रामः रावणम् all mean *"Rāma kills Rāvaṇa"*. Spoken Telugu puts the verb at the end (రాముడు రావణుడిని చంపాడు — Subject–Object–Verb), and Sanskrit prose usually prefers that same Telugu order.
+2. **Sanskrit marks gender, number and case on adjectives; English and Telugu do not.** English says *good boy, good girl, good children*; spoken Telugu says మంచి అబ్బాయి, మంచి అమ్మాయి, మంచి పిల్లలు — *good* and మంచి never change. Sanskrit matches the adjective to its noun: सुन्दरः बालः, सुन्दरी बाला, सुन्दराः बालाः.
+3. **Sanskrit and English verbs do not show gender; Telugu verbs do.** Spoken Telugu says వాడు వచ్చా**డు** ("he came") vs ఆమె వచ్చి**ంది** ("she came"). English uses the same verb (*he came, she came*), and so does Sanskrit: सः आगच्छत्, सा आगच्छत्!
+
+> [english] Why English word-order instinct needs retraining :: When reading a Sanskrit verse, resist the English habit of assuming the **first noun is the subject** and the **noun after the verb is the object**. In रावणं रामः हन्ति, रावणम् comes first — yet its **-म्** ending (like English *hi**m***!) marks it as the object ("Rāvaṇa"), and रामः (-ः) is the subject ("Rāma"). Always check the ending before translating.
 
 > [compare] One verse, two word orders :: Gītā 2.47 says कर्मणि एव अधिकारः ते: "in action alone (is) right your". Telugu prose order is నీకు కర్మయందే అధికారం. The Sanskrit is free to put कर्मणि first for emphasis, because -इ already says "in".
 
-## How each tradition describes grammar
-| Telugu grammar | Sanskrit grammar |
-|---|---|
-| సంజ్ఞా పరిచ్ఛేదం: terms (అచ్చులు, హల్లులు, ద్రుతం, కళ…) | संज्ञा sūtras: technical terms (वृद्धि, गुण, इत्, पद…) |
-| సంధి పరిచ్ఛేదం | सन्धि (Aṣṭādhyāyī book 6 and 8) |
-| తత్సమ పరిచ్ఛేదం: how Sanskrit words enter Telugu | — |
-| కారక పరిచ్ఛేదం | कारक (1.4.23–55, 2.3) |
-| సమాస పరిచ్ఛేదం | समास (book 2) |
-| తద్ధిత పరిచ్ఛేదం | तद्धित (books 4–5) |
-| క్రియా పరిచ్ఛేదం | तिङ् / धातु (book 3) |
-| కృదంతం | कृत् (book 3) |
+## Grammar roadmap (if you ever see traditional terms)
+You do not need to memorise traditional chapter names, but if you look at a Telugu or Sanskrit commentary, here is what each topic covers in plain English:
 
-> [note] The two great grammars :: Pāṇini's Aṣṭādhyāyī (c. 5th century BCE, about 4,000 sūtras) describes all of Sanskrit. Telugu's first grammar, Nannaya's Āndhra Śabda Cintāmaṇi, was written in Sanskrit on Pāṇini's model; Chinnaya Sūri's Bālavyākaraṇam (1858) is the school grammar most Telugu speakers know. That shared heritage is why Telugu grammar terms map so well onto Sanskrit ones.
+@nocards
+| Traditional topic | Sanskrit term | Plain English meaning |
+|---|---|---|
+| సంజ్ఞ (technical names) | संज्ञा | Basic labels for sound and word groups (vowels, stems, endings) |
+| సంధి (sound-joining) | सन्धि | How two neighbouring sounds blend when spoken together (Unit 8) |
+| కారకం / విభక్తి (roles & cases) | कारक / विभक्ति | Who did what to whom, with what, from where, where (Units 4, 11) |
+| సమాసం (compound words) | समास | Joining words into one compound like *sunlight* or దేవాలయం (Unit 9) |
+| తద్ధితం (word-from-word suffixes) | तद्धित | Making *Vedic* from *Veda*, or *goodness* from *good* (Unit 10) |
+| క్రియ / ధాతువు (verbs & roots) | तिङ् / धातु | Verb roots and tense/mood tables (Unit 6) |
+| కృదంతం (participles & infinitives) | कृत् | Making *done, doing, having done, to do* from a verb root (Unit 7) |
+
+> [note] Why Telugu and Sanskrit share grammar names :: Pāṇini's Aṣṭādhyāyī (c. 5th century BCE, about 4,000 short rules) describes all of Classical Sanskrit. Centuries later, Telugu grammarians (Nannaya, then Chinnaya Sūri in his 1858 *Bālavyākaraṇam*) borrowed Pāṇini's Sanskrit terms to describe Telugu. Even if you forgot those school terms, learning them directly in Sanskrit is cleaner because they were invented for Sanskrit in the first place!
 
 @ex
 sa: रामः रावणं हन्ति । रावणं रामः हन्ति । हन्ति रामः रावणम् ।

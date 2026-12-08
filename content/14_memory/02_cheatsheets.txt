@@ -46,18 +46,18 @@ Each sheet collects a part of the grammar you have already met. The lesson numbe
 
 > [memory] Neuter is masculine with three changes :: वन is declined exactly like राम except in the 1st and 2nd cases (and vocative): वनम्, वने, वनानि. The other a-stem neuters work the same way. Neuter i- and u-stems (वारि, मधु) also add न् before vowel endings: वारिणे, मधुनः.
 
-## The Telugu case list and Sanskrit (lesson 2.3)
+## Cases: English, spoken Telugu & Sanskrit (lessons 2.3, 2.8)
 @nocards
-| విభక్తి | తెలుగు ప్రత్యయాలు | సంస్కృతం (राम, ఏకవచనం) | తెలుగు అర్థం |
-|---|---|---|---|
-| ప్రథమా | డు, ము, వు, లు | रामः | రాముడు |
-| ద్వితీయా | ని, ను, ల, గూర్చి, గురించి | रामम् | రాముని |
-| తృతీయా | చేత, చే, తోడ, తో | रामेण | రామునిచేత, రామునితో |
-| చతుర్థీ | కొఱకు, కై | रामाय | రాముని కొఱకు, రామునికై |
-| పంచమీ | వలన, కంటె, పట్టి | रामात् | రాముని వలన, రాముని కంటె |
-| షష్ఠీ | కి, కు, యొక్క, లో, లోపల | रामस्य | రాముని యొక్క |
-| సప్తమీ | అందు, న | रामे | రామునియందు |
-| సంబోధన | ఓ, ఓరి, ఓయి, ఓసి | हे राम | ఓ రామా |
+| విభక్తి | English role / preposition | Everyday spoken Telugu | Old textbook suffixes | Sanskrit (राम, sg.) |
+|---|---|---|---|---|
+| ప్రథమా (1) | Subject (*he*, who does it) | రాముడు | డు, ము, వు, లు | रामः |
+| ద్వితీయా (2) | Object (*him*) & *"to"* (motion) | రాముడిని, ఊరికి (వెళ్ళు) | ని, ను, ల, గూర్చి, గురించి | रामम् |
+| తృతీయా (3) | *"with"* (tool/person), *"by"* (passive) | రాముడితో, కత్తితో, రాముడి చేత | చేత, చే, తోడ, తో | रामेण |
+| చతుర్థీ (4) | *"to"* (recipient), *"for"* (purpose) | రాముడికి (ఇవ్వు), రాముడి కోసం | కొఱకు, కై | रामाय |
+| పంచమీ (5) | *"from"*, *"than"*, *"because of"* | రాముడి నుండి, కంటే, వల్ల | వలన, కంటె, పట్టి | रामात् |
+| షష్ఠీ (6) | *"of"* / *-'s* (*his*, possession) | రాముడి (పుస్తకం) | కి, కు, యొక్క, లో, లోపల | रामस्य |
+| సప్తమీ (7) | *"in, on, at, among"* | రాముడిలో, అడవిలో | అందు, న | रामे |
+| సంబోధన (8) | Direct call (*"O Rāma!"*) | ఓ రామా! / రామా! | ఓ, ఓరి, ఓయి, ఓసి | हे राम |
 
 > [compare] Same names, different jobs :: Telugu borrowed the eight names from Sanskrit, but the jobs differ at the edges. Telugu "రామునికి ఇచ్చాడు" uses షష్ఠీ కి for "to", where Sanskrit uses the 4th case (रामाय ददाति). Telugu "ఇంటిలో" is షష్ఠీ లో, where Sanskrit uses the 7th (गृहे). Trust the Sanskrit case, not the Telugu label.
 
@@ -110,7 +110,7 @@ The neuter is तत् ते तानि in the 1st and 2nd cases and the sam
 | विधिलिङ् మధ్యమ | भवेः | भवेतम् | भवेत |
 | विधिलिङ् ఉత్తమ | भवेयम् | भवेव | भवेम |
 
-> [warning] ప్రథమ పురుష is "he", not "I" :: Sanskrit grammar counts persons from the other end. प्रथम पुरुष is the 3rd person (he, she, it), मध्यम पुरुष is "you", and उत्तम पुरुष is "I, we". Telugu school grammar follows the same Sanskrit names, so this should already feel familiar.
+> [warning] प्रथम पुरुष is English 3rd person ("he"), NOT "I" :: Sanskrit counts persons in the opposite order from English: Row 1 (**प्रथम पुरुष**) is *he / she / it / they*, Row 2 (**मध्यम पुरुष**) is *you*, and Row 3 (**उत्तम पुरुष**) is *I / we*.
 
 ## Verb endings: लभ्, आत्मनेपद (lessons 6.3, 6.4, 6.6)
 @nocards
@@ -189,7 +189,7 @@ The neuter is तत् ते तानि in the 1st and 2nd cases and the sam
 | ए/ओ (word end) + अ | ए/ओ + ऽ | पूर्वरूप | हरे + अत्र → हरेऽत्र |
 | dual ई, ऊ, ए + vowel | no change | प्रगृह्य | हरी एतौ |
 
-> [telugu] You know four of these by name :: Telugu grammar teaches సవర్ణదీర్ఘ, గుణ, వృద్ధి and యణాదేశ సంధి for Sanskrit words in Telugu: విద్యార్థి, దేవేంద్రుడు, సదైవ, ప్రత్యేకం. They are the same rules.
+> [telugu] Everyday Telugu words hold the four main vowel sandhis :: **విద్యార్థి** (విద్యా + అర్థి: సవర్ణదీర్ఘ, matching vowels lengthen), **దేవేంద్రుడు** (దేవ + ఇంద్ర: గుణ, అ+ఇ→ఏ), **సదైవ** (సదా + ఏవ: వృద్ధి, ఆ+ఏ→ఐ), **ప్రత్యేకం / స్వాగతం** (ప్రతి + ఏకం, సు + ఆగతం: యణ్, ఇ→య్, ఉ→వ్).
 
 ## Visarga sandhi (lesson 8.5)
 @nocards
@@ -341,6 +341,23 @@ When you meet an unknown word in a verse, look at its end. This table lists the 
 | -तव्य, -अनीय | "to be done" | कर्तव्यम्, स्मरणीयम् |
 
 > [memory] Read words from the right :: Telugu speakers already read from the right: in రాముని యొక్క the meaning sits in the ending. Sanskrit is the same, only more so. Train your eye to jump to the last two syllables of a word before reading the start.
+
+## English → Sanskrit quick map (lesson 2.8)
+@nocards
+| English pattern | Sanskrit rule | Watch out for |
+|---|---|---|
+| *reads* **and** *is reading* | one present verb (**लट्**: पठति) | never add अस्ति ("is") for *-ing*! |
+| *-ing* ("while doing / who is doing") | **शतृ / शानच्** (पठन्, लभमानः) | agrees with its noun in gender, number, case |
+| *-ing* ("after doing / having done") | **क्त्वा / ल्यप्** (पठित्वा, आगम्य) | must share the **same subject** as main verb |
+| *-ing* as a noun ("reading is good") | **-अनम् / -तिः** (पठनम्) | declinable noun, not a participle |
+| *"to do"* (purpose / infinitive) | **तुमुन्** (पठितुम्, द्रष्टुम्) | invariable; pairs with इच्छति, शक्नोति, अर्हति |
+| *should / may / might / would* | **विधिलिङ्** (पठेत्, कुर्यात्, स्यात्) | one Sanskrit mood covers all 6 English modals |
+| *was done by X* (passive) | X in **3rd case**, object in **1st**, **-यते / क्त** | रामेण रावणः हन्यते / हतः |
+| *"I have X"* | owner in **6th case** + अस्ति | मम पुस्तकम् अस्ति ("of-me a book is") |
+| *"the man who…"* (relative clause) | **"who … he"** (**यः … सः**, **यत्र … तत्र**) | put the य-clause first, pick up with त-word |
+| *"said that he would…"* | exact quote + **इति** (Telugu అని) | never shift tense or pronoun: "गमिष्यामि" इति अवदत् |
+| *"The sun having risen…"* | both words in **7th case** (**सति सप्तमी**) | सूर्ये उदिते (used when subjects differ) |
+| *a, an, the* | omitted | Sanskrit has no articles |
 
 ## What Telugu has that Sanskrit lacks (lesson 2.6)
 - Gender in the verb: చేశాడు, చేసింది. Sanskrit verbs show person and number only: अकरोत् for both.

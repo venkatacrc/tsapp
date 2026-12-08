@@ -65,6 +65,8 @@ The compound describes something not named in it (अनेकमन्यपद
 
 > [warning] Same compound, two analyses :: नीलकण्ठः as karmadhāraya = "a blue throat" (नीलः कण्ठः); as bahuvrīhi = "he who has a blue throat" (Śiva / a peacock). पीताम्बरम् = "yellow cloth"; पीताम्बरः = Kṛṣṇa. Context decides: does the compound refer to the thing itself or to its owner?
 
+> [english] English Bahuvrīhis: *blue-eyed, barefoot, lion-hearted, four-armed* :: English builds Bahuvrīhis in two ways — either as nouns like **redhead**, **paperback**, **loudmouth** (a person *whose* mouth is loud!), or by adding *-ed*: **blue-eyed** (పుష్కరాక్షః *lotus-eyed*), **lion-hearted**, **four-armed** (చతుర్భుజః), **mighty-armed** (మహాబాహుః). And English Dvandvas work just like **सुखदुःखे** and **शीतोष्णम्**: *bittersweet, singer-songwriter, mother-and-father*.
+
 @ex gita:2:38
 split: सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततः युद्धाय युज्यस्व न एवं पापम् अवाप्स्यसि ॥
 w: सुखदुःखे = సుఖదుఃఖాలను (dvandva, neuter dual); समे = సమానంగా; कृत्वा = చేసి (భావించి); लाभालाभौ = లాభనష్టాలను (dvandva, m. dual); जयाजयौ = జయాపజయాలను (dvandva, m. dual); ततः = అప్పుడు; युद्धाय = యుద్ధానికి; युज्यस्व = సిద్ధమవ్వు (passive-form imperative of युज्); न एवम् = ఇలా అయితే కాదు; पापम् = పాపాన్ని; अवाप्स्यसि = పొందుతావు

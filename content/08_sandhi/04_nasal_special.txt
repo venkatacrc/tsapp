@@ -22,6 +22,8 @@ Inside a word, anusvāra before a stop must become the nasal of that stop's row 
 
 > [compare] Telugu writes ం everywhere :: Telugu spelling writes సంకల్పం, సంతోషం, సంపూర్ణం with the round ం, and Telugu speakers pronounce it as the class nasal anyway. Devanagari editions often write the nasal explicitly: सङ्कल्पः, सन्तोषः, सम्पूर्णम्. Both are correct; what you say is the same.
 
+> [english] English *im-possible, in-tolerant, i[ŋ]-correct* is the exact same rule! :: Say English **im**possible (lips close → *m* before *p*), **in**tolerant (tongue at teeth → *n* before *t*), and **in**correct (back of tongue at throat → *ng* [ŋ] before *k*!). Your mouth automatically matches the nasal to the following stop — Sanskrit simply writes that exact matching nasal: **सम् + पूर्णम् → सम्पूर्णम्**, **सम् + तोषः → सन्तोषः**, **शम् + करः → शङ्करः**.
+
 > [note] Before य ल व the nasal can be nasalised :: सं + यमः → संयमः or सँय्यमः; सं + लापः → संलापः or सँल्लापः (8.4.59 option). Recitation traditions differ; texts usually just write ं.
 
 ## Final न्

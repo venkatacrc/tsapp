@@ -42,6 +42,8 @@ Dual: m. इमौ, f./n. इमे; आभ्याम्; अनयोः.
 
 > [compare] Telugu ఈ / ఆ, ఇతడు / అతడు :: Telugu has a two-way system: ఈ-ఇతడు-ఇది (near), ఆ-అతడు-అది (far). Sanskrit has एतद् and इदम् for "this", तद् for "that / he" and अदस् for "that over there" (असौ). In practice: एषः = ఇతడు, सः = అతడు, अयम् = ఈ.
 
+> [english] तद् means BOTH "he / she / it" AND "that" :: English has separate words for *he / him / his* and *that / those*. Sanskrit uses one table (**तद्**) for both! Alone, **सः पठति** means *"he reads"*; right before an agreeing noun, **सः बालः पठति** means *"that boy reads"* (and **तस्मिन् वने** = *"in that forest"*). Notice too that neuter **तत्** is the direct Indo-European cousin of English **that**!
+
 ## अदस् (that yonder)
 m. **असौ** अमू अमी, अमुम् अमू अमून्, अमुना अमूभ्याम् अमीभिः, अमुष्मै, अमुष्मात्, अमुष्य अमुयोः अमीषाम्, अमुष्मिन् अमीषु. f. असौ अमू अमूः, अमूम्, अमुया, अमुष्यै, अमुष्याः, अमूषाम्. n. अदः अमू अमूनि. Gītā 11.26 अमी च त्वां धृतराष्ट्रस्य पुत्राः "and those sons of Dhṛtarāṣṭra".
 

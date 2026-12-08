@@ -1,0 +1,116 @@
+@title ఆంగ్లం నుండి సంస్కృతం · Mapping English rules to Sanskrit
+@summary How English grammar translates into Sanskrit: prepositions and pronouns → the 8 cases; tenses, modals and helper verbs → the 10 lakāras; untangling English "-ing" into four distinct Sanskrit forms; and converting English SVO clauses into Sanskrit.
+
+## Why English maps so well to Sanskrit
+English and Sanskrit are both **Indo-European** languages. Over thousands of years English dropped most of its word endings and replaced them with **prepositions** (*to, with, from, of, in*), **helper verbs** (*is, will, should, have, would*) and **strict Subject–Verb–Object order**. Once you know which Sanskrit ending replaces which English helper word, you can translate directly between English and Sanskrit without needing any intermediate grammar jargon.
+
+## 1. English pronouns & prepositions → the 8 Sanskrit cases
+English still preserves three cases in its pronouns (**he / him / his**, **I / me / my**, **who / whom / whose**). For all eight cases, match the English role or preposition to the Sanskrit case:
+
+| English clue | Sanskrit case | Example (English → Sanskrit) |
+|---|---|---|
+| Subject (who does the verb: *I, he, she, they*) | **1. प्रथमा** (Nominative) | ***Rāma** reads* → **रामः** पठति |
+| Direct object (*me, him, whom*) | **2. द्वितीया** (Accusative) | *I see **Rāma*** → अहं **रामं** पश्यामि |
+| *"to / into / towards"* a destination | **2. द्वितीया** (Accusative!) | *goes **to the forest*** → **वनं** गच्छति |
+| *"with / by means of"* a tool | **3. तृतीया** (Instrumental) | *writes **with a hand*** → **हस्तेन** लिखति |
+| *"by"* the doer in a passive sentence | **3. तृतीया** (Instrumental) | *killed **by Rāma*** → **रामेण** हतः |
+| *"with"* a companion (person) | **3. तृतीया + सह** | *goes **with Sītā*** → **सीतया सह** गच्छति |
+| *"to"* a recipient, *"for"* a purpose/benefit | **4. चतुर्थी** (Dative) | *gives **to Rāma***, ***for liberation*** → **रामाय** ददाति, **मुक्तये** |
+| *"from"* (moving away), *"than"*, *"because of"* | **5. पञ्चमी** (Ablative) | *falls **from a tree***, *greater **than me*** → **वृक्षात्** पतति, **मत्तः** परतरम् |
+| *-'s* or *"of"* (possession, relation: *my, his, whose*) | **6. षष्ठी** (Genitive) | ***Rāma's** son / son **of Rāma*** → **रामस्य** पुत्रः |
+| *"I have X"* (literally *"of-me X is"*) | **6. षष्ठी + अस्ति** | ***I have** a book* → **मम** पुस्तकम् अस्ति |
+| *"in / on / at / among"* (place, time, group) | **7. सप्तमी** (Locative) | ***in the house***, ***at dawn***, *best **among men*** → **गृहे**, **प्रभाते**, **नरेषु** श्रेष्ठः |
+| Direct call (*"O Rāma! / Listen, friend!"*) | **8. सम्बोधन** (Vocative) | ***O Arjuna!*** → **हे अर्जुन** / **पार्थ** |
+
+> [warning] Three dangerous English prepositions: "to", "with", "of" ::
+> • **"to"**: Destination (*go **to** school*) = **2nd case** (विद्यालयं गच्छति). Recipient (*give **to** a friend*) = **4th case** (मित्राय ददाति). Infinitive (*want **to** read*) = **-तुम्** (पठितुम् इच्छति).
+> • **"with"**: Tool (*cut **with** an axe*) = **3rd case alone** (परशुना). Person (*walk **with** father*) = **3rd case + सह** (पित्रा सह).
+> • **"of"**: Possession (*king **of** men*) = **6th case** (नराणां नराधिपः). *"Afraid **of** thieves"* = **5th case** ("from": चोरात् बिभेति)!
+
+## 2. English tenses & modal verbs → Sanskrit lakāras
+English builds tenses and moods out of auxiliary ("helping") verbs; Sanskrit uses one conjugated verb (or participle):
+
+| English verb pattern | Sanskrit choice | Example (पठ् "read", कृ "do") |
+|---|---|---|
+| *reads* **OR** *is / am / are reading* | **लट्** (Present — one form for both!) | सः **पठति** (*he reads / he is reading*) |
+| *read / did read / has read / had read* | **क्तवतु** participle (easy) or **लङ् / लिट् / लुङ्** | सः **पठितवान्** · **अपठत्** · **उवाच** (*said*) |
+| *used to read / would read every day* | **लट् + स्म** (or लङ्) | प्रतिदिनं **पठति स्म** |
+| *will read / shall read* | **लृट्** (Future: `-स्य-` / `-ष्य-`) | सः **पठिष्यति**, अहं **करिष्यामि** |
+| *Read! / Please read* | **लोट्** 2nd person (or 3rd with भवान्) | **पठ**! / भवान् **पठतु** |
+| *Let him be / May all be happy / Let's go* | **लोट्** 3rd or 1st person | **अस्तु** / सर्वे **भवन्तु** सुखिनः / **गच्छाम** |
+| *Don't grieve! / Do not go!* | **मा** + augmentless लुङ् (or लोट्) | **मा शुचः** / **मा गच्छ** |
+| *should / ought to / may / might / would* | **विधिलिङ्** (Optative: `-एत्` / `-यात्`) | सत्यं **ब्रूयात्** (*one should speak truth*), **पठेत्** |
+| *must be done / is to be done / -able* | Gerundive (**-तव्य / -अनीय / -य**) | मया **कर्तव्यम्** (*must be done by me*), **अदृश्यः** (*invisible*) |
+| *If X had happened, Y would have happened* | **लृङ्** (Conditional: `अ-` + `-स्य-`) | यदि अपठिष्यत्, **उत्तीर्णः अभविष्यत्** |
+
+> [english] Never translate helping verbs word-for-word :: Beginners thinking in English often try to translate *"He **is** reading"* as सः **अस्ति** पठति — that is ungrammatical! **पठति** alone already means both *"he reads"* and *"he is reading"*. Likewise, *"He **did** not go"* is simply **सः न अगच्छत्** (there is no helper verb *"did"*).
+
+## 3. Untangling English "-ing" — four completely different Sanskrit forms!
+English uses **-ing** for four totally different jobs. Always ask *which job* the English *-ing* word is doing before choosing the Sanskrit form:
+
+| Job of "-ing" in English | Test in plain English | Sanskrit construction | Example |
+|---|---|---|---|
+| 1. Main present verb (*"He **is reading** a book"*) | Has *am / is / are* as a helper verb | Plain present verb (**लट्**) | सः पुस्तकं **पठति** |
+| 2. Simultaneous / adjective (*"The boy **running** fell"*, *"He walks **singing***") | Means *"while doing"* or *"who is doing"* | Present participle (**शतृ / शानच्**: `-अन्`, `-मान`) | **धावन्** बालः अपतत्; **गायन्** गच्छति |
+| 3. Prior action (*"**Finishing** dinner, he slept"*, *"After **seeing** him…"*) | Happened **before** the main verb (*"having done"*) | Absolutive (**क्त्वा / ल्यप्**: `-त्वा`, `-य`) | भोजनं **कृत्वा** सुप्तवान्; तं **दृष्ट्वा** |
+| 4. Action noun / gerund (*"**Reading** is good"*, *"fond of **wandering***") | Acts as a **noun** ("the act of X") | Verbal noun (**-अनम् / -तिः**) | **पठनम्** उत्तमम्; **भ्रमणम्** |
+
+> [memory] "While", "After", or "The act of"? :: Replace English *-ing* with a clearer phrase: if it means **is X-ing**, use **पठति**; if **while X-ing**, use **पठन्** (చేస్తూ); if **after X-ing**, use **पठित्वा** (చేసి); if **the act of X-ing**, use **पठनम्** (చదవడం).
+
+## 4. Converting English sentence structure into Sanskrit
+1. **Drop all articles (*a, an, the*).** Sanskrit has none: *a king, the king* → राजा (context decides whether it is definite or indefinite).
+2. **Flip English relative clauses ("the man who…") into "who … he" (यः … सः).**
+   - English: *"The person **who** meditates on Me reaches peace."*
+   - Sanskrit blueprint: *"Who meditates on Me, **he** reaches peace"* → **यः** मां ध्यायति, **सः** शान्तिम् आप्नोति.
+3. **Keep direct quotes with इति instead of "that…".**
+   - English: *"Arjuna thought **that he would** not fight."*
+   - Sanskrit blueprint: *"'I will not fight' **इति** Arjuna thought"* → **"न योत्स्ये" इति** अर्जुनः अमन्यत.
+4. **English "The sun having risen…" = Sanskrit 7th-case absolute (सति सप्तमी).**
+   - When two clauses have different subjects (*"When the sun had risen, the boy woke up"* / *"The sun having risen…"*), put both noun and participle in the **7th case**: **सूर्ये उदिते** बालः उत्तिष्ठति (Unit 11.4).
+
+@ex
+title: One English paragraph, four mappings in action
+sa: यः छात्रः प्रातः उत्थाय गीतां पठति, सः शान्तिं लभते ।
+te: ఏ విద్యార్థి ఉదయాన్నే లేచి గీతను చదువుతాడో, అతడు శాంతిని పొందుతాడు.
+en: The student who gets up in the morning and reads the Gītā attains peace.
+w: यः छात्रः = which student ("the student who…"); प्रातः = in the morning; उत्थाय = having risen ("getting up and…"); गीताम् = the Gītā (2nd case, no "the"); पठति = reads; सः = he; शान्तिम् = peace (2nd case); लभते = obtains
+note: Notice all four English-to-Sanskrit conversions: (1) no "the"; (2) "the student who…" becomes यः छात्रः … सः; (3) "gets up and reads" (prior action) uses the absolutive उत्थाय ("having risen"); (4) objects गीताम् and शान्तिम् take -म् regardless of position.
+@end
+
+@quiz
+q: How do you translate English "He is reading" into Sanskrit?
+* सः पठति (one present-tense verb covers both "reads" and "is reading")
+- सः अस्ति पठति
+- सः अस्ति पठन् only
+why: Never translate English helper "is" separately in the present continuous; लट् (पठति) covers both simple and continuous present.
+
+q: English "to" appears in "goes to the village" and "gives to Rāma". Which cases do they take in Sanskrit?
+* 2nd case for destination (ग्रामं गच्छति), 4th case for recipient (रामाय ददाति)
+- 4th case for both
+- 2nd case for both
+why: Motion toward a place takes the accusative (2nd); giving to a recipient takes the dative (4th).
+
+q: In English "Finishing his work, he went home", how should "Finishing" be translated?
+* कृत्वा (absolutive "having done", since the work was finished BEFORE going home)
+- कुर्वन् (present participle "while doing")
+- करणम् (verbal noun)
+why: When English -ing describes an action completed before the main verb (same subject), Sanskrit uses the absolutive (-त्वा / -य).
+
+q: How does Sanskrit express English "I have a book"?
+* मम पुस्तकम् अस्ति ("of-me a book is", 6th case)
+- अहं पुस्तकं धारयामि always
+- मह्यं पुस्तकम् अस्मि
+why: Sanskrit has no everyday verb "to have"; possession uses the 6th case (मम / तस्य) + अस्ति.
+
+q: English "The man who came is my friend" is structured in Sanskrit relative style as:
+* यः पुरुषः आगतः, सः मम मित्रम् ("Which man came, he [is] my friend")
+- पुरुषः कः आगतः अस्ति मम मित्रम्
+- सः पुरुषः यः मम मित्रम् आगतः
+why: कः asks a question ("who?"); relative "who" is यः, paired with सः in the main clause, and "is" (अस्ति) and articles ("the") are omitted.
+
+q: English "afraid of the thief" uses which Sanskrit case for "thief"?
+* 5th case (चोरात् बिभेति — "fears from the thief")
+- 6th case (चोरस्य — because English says "of")
+- 2nd case
+why: Don't trust English "of" blindly: verbs of fear and protection take the source of fear in the 5th (ablative) case.
+@end

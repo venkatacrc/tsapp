@@ -1,8 +1,8 @@
 @title వాక్యాలు · Sentences side by side
-@summary How a Telugu sentence is built and how the same thought is built in Sanskrit: "is" sentences, agreement, questions, "and", "not", quoting with అని / इति, relative clauses, and the passive.
+@summary How the same thought is built in spoken Telugu, English and Sanskrit: "is" sentences, agreement, questions (*wh-* = क-), "and", "not", quoting with అని / इति, relative clauses, and the passive.
 
-## 1. "X is Y" — no verb needed in either
-Telugu says రాముడు మంచివాడు without "is". Sanskrit can do the same: रामः साधुः. The verb अस्ति is optional in the present.
+## 1. "X is Y" — no verb needed in Telugu or Sanskrit (unlike English!)
+English **must** put *"is / am / are"* in every identity sentence (*"Rāma **is** good"*, *"This **is** a book"*). Spoken Telugu leaves it out (రాముడు మంచివాడు, ఇది పుస్తకం), and Sanskrit does too: रामः साधुः, इदं पुस्तकम्. The verb अस्ति is optional in the present.
 
 | Telugu | Sanskrit |
 |---|---|
@@ -15,11 +15,11 @@ Telugu says రాముడు మంచివాడు without "is". Sanskrit c
 > [compare] The predicate agrees :: In Sanskrit the predicate noun or adjective takes the same case (nominative) and, if it is an adjective, the same gender and number: सीता साध्वी, फलं मधुरम्, वृक्षाः उन्नताः. Telugu adjectives never change: మంచి.
 
 ## 2. Agreement
-| Rule | Telugu | Sanskrit |
-|---|---|---|
-| verb agrees with subject in | person, number, **gender** | person, number |
-| adjective agrees with noun in | nothing | gender, number, case |
-| participle agrees with | — | its noun, like an adjective |
+| Rule | English | Spoken Telugu | Sanskrit |
+|---|---|---|---|
+| verb agrees with subject in | person, number (*he goes / they go*) | person, number, **gender** | person, number |
+| adjective agrees with noun in | nothing (*good boy / good girls*) | nothing (మంచి) | gender, number, case |
+| participle agrees with | nothing | — | its noun, like an adjective |
 
 ## 3. Questions
 Telugu adds -ఆ to the end of a word or uses a question word: నువ్వు వచ్చావా? ఎవరు వచ్చారు? Sanskrit puts **किम्** or **अपि** at the start for a yes/no question, or uses a question word (क-words):
@@ -36,6 +36,8 @@ Telugu adds -ఆ to the end of a word or uses a question word: నువ్వ�
 | ఎంత? | कियत्? |
 | ఏది? (which of many) | कतमः? |
 
+> [english] English *wh-* words are Sanskrit क-words in disguise :: Because of Indo-European sound change (Grimm's Law: *k* → *wh / h*), English **wh**o, **wh**at, **wh**ere, **wh**en, **h**ow correspond directly to Sanskrit **कः, किम्, कुत्र, कदा, कथम्** — and English **th**at, **th**ere, **th**en, **th**us correspond to Sanskrit **तत्, तत्र, तदा, तथा**!
+
 > [memory] క-words ask, య-words relate, త-words point :: కః (who?), యః (who, the one that), సః (he). కదా (when?), యదా (when, as in "when X…"), తదా (then). కుత్ర (where?), యత్ర (where…), తత్ర (there). One pattern, dozens of words. Gītā 18.78: यत्र योगेश्वरः कृष्णः … तत्र श्रीः "where Kṛṣṇa is … there is fortune".
 
 ## 4. "And", "or", "also"
@@ -51,7 +53,7 @@ Telugu adds -ఊ (-ఉ) to each word: రాముడూ సీతా వచ్�
 > [warning] च never starts a sentence :: Telugu ఇంకా, మరియు can begin a sentence. Sanskrit च, वा, अपि, एव, तु, हि are **enclitic**: they always come after the word they attach to. सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज: एकम् "alone" emphasises माम्.
 
 ## 5. Negation
-Telugu builds negative verb forms: చేయను, చేయలేదు, రాడు. Sanskrit simply puts **न** before the verb (or the word negated): न करोमि, न अकरोत्, न आगच्छति.
+Telugu builds special negative verb forms (చేయను, చేయలేదు, రాడు), and English has to bring in *do / does / did* (*"I **do not** know"*, *"He **did not** come"*). Sanskrit is simpler than both: just put **न** before the ordinary verb — न करोमि, न अकरोत्, न आगच्छति.
 
 > [compare] Gītā 2.20 :: न जायते म्रियते वा कदाचित् "it is not born, nor does it ever die": one न covers both verbs. Telugu needs two negative verbs: పుట్టదు, చావదు.
 
@@ -65,15 +67,20 @@ Telugu ends a quotation or thought with **అని**: "నేను వస్�
 | రాముడనే రాజు | राम इति प्रसिद्धः राजा |
 | ఏమి చేయాలని ఆలోచిస్తున్నాను. | किं करोमि इति चिन्तयामि। |
 
-> [telugu] అని = इति, exactly :: This is one of the closest matches between the two languages. Telugu అనగా, అనే, అని all have Sanskrit इति behind them. Gītā 3.27: कर्ता अहम् इति मन्यते "he thinks 'I am the doer'" = నేను కర్తను అని తలంచును.
+> [english] Don't shift tenses like English indirect speech :: In English, *"I will come"* shifts to *"He said **that he would** come"*. Never shift tense or person in Sanskrit! Just keep the speaker's exact words and add **इति** right after them, exactly as you say **అని** in Telugu: "अहम् आगमिष्यामि" इति रामः अवदत्.
+
+> [telugu] అని = इति, word for word :: This is one of the closest matches between Telugu and Sanskrit. Telugu అనగా, అనే, అని all mirror Sanskrit इति. Gītā 3.27: कर्ता अहम् इति मन्यते "he thinks 'I am the doer'" = నేను కర్తను అని అనుకుంటాడు.
 
 ## 7. Relative clauses
-Telugu uses an **adjectival participle** before the noun: నేను చదివిన పుస్తకం. Sanskrit has two ways:
+Compare all three languages for *"the book that I read"*:
+- **Spoken Telugu** puts a participle before the noun: **నేను చదివిన పుస్తకం**.
+- **English** puts the noun first and attaches *who / which / that* after it: **the book *which* I read**.
+- **Sanskrit** can use a participle like Telugu, OR a two-part **"which … that" (यद् … तद्)** frame:
 
-| Way | Sanskrit | Literally |
+| Way | Sanskrit | Word-for-word |
 |---|---|---|
-| participle (like Telugu) | मया पठितं पुस्तकम् | by-me read book |
-| यद् … तद् (relative + correlative) | यत् पुस्तकम् अहम् अपठम्, तत् … | which book I read, that … |
+| participle (like Telugu చదివిన పుస్తకం) | मया पठितं पुस्तकम् | by-me read book |
+| यद् … तद् ("which … that") | यत् पुस्तकम् अहम् अपठम्, तत् उत्तमम् | **which** book I read, **that** (is) good |
 
 The यद्–तद् pair is everywhere in the Gītā: यः … सः, या … सा, यत् … तत्, यदा … तदा, यत्र … तत्र.
 
@@ -83,16 +90,16 @@ note: सः यत् प्रमाणं कुरुते लोकः त
 note: Telugu builds the same thought with a participle: శ్రేష్ఠుడు ఏది ఆచరిస్తాడో, దానినే ఇతరులూ ఆచరిస్తారు — Telugu too uses ఏది…అదే, a borrowed relative pattern.
 @end
 
-## 8. Passive sentences
-Telugu rarely uses the passive (చేయబడెను sounds bookish). Sanskrit uses it all the time, especially with past participles: "by Rāma Rāvaṇa (was) killed" is the normal way to say "Rāma killed Rāvaṇa".
+## 8. Passive sentences — lean on English here!
+Spoken Telugu rarely uses the passive (రామునిచేత చంపబడెను sounds stiff and bookish; we naturally say రాముడు చంపాడు). **English**, however, uses the passive all the time (*"Rāvaṇa was killed by Rāma"*, *"The book is read by me"*) — and Sanskrit's passive maps **1-to-1 onto English**:
 
-| Active | Passive |
+| Active (Sanskrit / English) | Passive (Sanskrit / English) |
 |---|---|
-| रामः रावणम् अहन् | रामेण रावणः हतः |
-| अहं ग्रन्थं पठामि | मया ग्रन्थः पठ्यते |
-| सा गीतं गायति | तया गीतं गीयते |
+| रामः रावणम् अहन् — *Rāma killed Rāvaṇa* | रामेण रावणः हतः — *By Rāma, Rāvaṇa (was) killed* |
+| अहं ग्रन्थं पठामि — *I read the book* | मया ग्रन्थः पठ्यते — *By me, the book is read* |
+| सा गीतं गायति — *She sings a song* | तया गीतं गीयते — *By her, a song is sung* |
 
-> [memory] Passive = agent in తృతీయా, object in ప్రథమా :: Swap the roles: the doer goes into the instrumental (రామునిచేత → रामेण), the thing done becomes the subject (रावणः), and the verb or participle agrees with it (हतः). Telugu: రామునిచేత రావణుడు చంపబడెను.
+> [english] The English passive recipe works verbatim in Sanskrit :: Take *"Rāma killed Rāvaṇa"* → *"Rāvaṇa was killed **by Rāma**"*: (1) the doer gets *"by"* → **3rd case** (रामेण, मया, तया); (2) the object becomes the new **subject** → **1st case** (रावणः, ग्रन्थः, गीतम्); (3) the verb or past participle agrees with that new subject (हतः, पठ्यते, गीयते). When translating back into natural spoken Telugu, flip it active again: రాముడు రావణుడిని చంపాడు!
 
 @ex
 sa: अहं गीतां पठामि इति माता जानाति । किं त्वम् अपि पठसि ?

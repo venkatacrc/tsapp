@@ -24,7 +24,9 @@ A syllable is a vowel with the consonants before it. When consonants come betwee
 | short vowel + conjunct after it | गुरु | ध in धर्म (र्म follows), वि in विष्णु |
 | last syllable of a verse quarter | either (optional) | the పాదాంత rule |
 
-> [telugu] Same as Telugu ఛందస్సు :: Your Telugu grammar taught exactly this: దీర్ఘాక్షరం గురువు, సున్నా, విసర్గ కలిగినవి గురువు, సంయుక్తాక్షరానికి ముందున్నది గురువు, మిగిలినవి లఘువు. Telugu writes గురువు as U and లఘువు as I (or ।). Sanskrit books use ऽ (or —) for guru and । (or ∪) for laghu.
+> [telugu] Telugu ఛందస్సు marks :: If you ever saw U and I marks above a Telugu poem in a textbook, they mark this exact 2-beat / 1-beat rhythm: **గురువు** (heavy, 2 beats, marked **U** in Telugu and **ऽ** in Sanskrit) is any long vowel, any vowel with సున్నా (ం) or విసర్గ (ః), or any vowel right before a double/stacked consonant (ఒత్తు). Everything else is **లఘువు** (light, 1 beat, marked **I** or **।**).
+
+> [english] Duration (beats), not English stress (loudness) :: English poetry runs on **stress** — saying one syllable LOUDER than the next (*"to BE or NOT to BE"*). Sanskrit metre runs on **time duration**, like musical quarter-notes (1 beat) and half-notes (2 beats). In **राम** (*rā-ma*), hold *rā* twice as long as *ma*; in **धर्म** (*dhar-ma*), closing the first syllable with *r* makes *dhar* take two beats even though its *a* is short!
 
 > [memory] Two beats or one :: A heavy syllable takes two beats (मात्राs), a light one takes one. Heavy = long vowel, or a short vowel that is "closed" by ं, ः or the first consonant of a cluster.
 

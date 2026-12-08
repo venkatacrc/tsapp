@@ -1,10 +1,10 @@
 @title మీకు ఇప్పటికే తెలిసిన సంస్కృతం · The Sanskrit you already know
-@summary Telugu is a Dravidian language, but half its learned vocabulary is Sanskrit. Tatsama and tadbhava words, the Telugu endings that hide Sanskrit stems, and how to recover the stem from the Telugu word.
+@summary Telugu is a Dravidian language, yet half its everyday vocabulary is Sanskrit — and English is Sanskrit's Indo-European cousin. How to spot Sanskrit stems inside Telugu words, false friends, and shared English-Sanskrit roots.
 
 ## రెండు కుటుంబాలు, ఒకే పదసంపద
-Telugu and Sanskrit belong to different language families: Telugu is Dravidian (with Tamil, Kannada, Malayalam), Sanskrit is Indo-European (with Greek, Latin, Persian). Their **grammars** are built differently, as Unit 2 shows. But for more than a thousand years Telugu has borrowed Sanskrit words, so a Telugu speaker already knows thousands of Sanskrit stems. Your job is mostly to learn how Sanskrit *inflects* words you already know.
+Telugu and Sanskrit belong to different language families: Telugu is Dravidian (with Tamil, Kannada, Malayalam), while Sanskrit is **Indo-European** (the same family as **English**, Greek, Latin and Persian). Their **grammars** are built differently, as Unit 2 shows. But for more than a thousand years Telugu has borrowed Sanskrit words, so a Telugu speaker already uses thousands of Sanskrit roots in everyday conversation. Your job is mostly to learn how Sanskrit *changes the endings* of words you already say.
 
-> [telugu] తత్సమం, తద్భవం, దేశ్యం :: Traditional Telugu grammar sorts words into four kinds. **తత్సమం** (same as that, i.e. Sanskrit) words are Sanskrit stems with a Telugu ending added: రాముడు, వనము, నది. **తద్భవం** (born from that) words were reshaped by Prakrit and Telugu sound changes: అక్కరము from अक्षरम्, బ్రహ్మ → బమ్మ, ఆజ్ఞ → ఆన. **దేశ్యం** words are native Telugu: అమ్మ, ఇల్లు, ఊరు, చెట్టు. **అన్యదేశ్యం** are other borrowings: కుర్చీ, బస్సు.
+> [telugu] Four layers of words in everyday Telugu :: You don't need school labels to hear the difference, though here is what the four traditional names mean in plain words. **తత్సమం** ("same as Sanskrit") = a Sanskrit word with a small Telugu tail added so it rolls off a Telugu tongue: రాము-డు (रामः), పుస్తక-ం (पुस्तकम्), నది (नदी), గురు-వు (गुरुः). **తద్భవం** ("born from Sanskrit") = a Sanskrit word softened over centuries of spoken pronunciation: నిద్ర → నిదుర, అక్షరం → అక్కరం, ఆజ్ఞ → ఆన, బ్రహ్మ → బమ్మ. **దేశ్యం** ("native") = homegrown Telugu words: అమ్మ, ఇల్లు, ఊరు, నీళ్ళు, చెట్టు, అన్నం. **అన్యదేశ్యం** ("from other lands") = borrowings from English, Persian or Portuguese: బస్సు, కుర్చీ, కాఫీ, ఆఫీసు.
 
 ## Telugu endings that hide the Sanskrit word
 A tatsama in Telugu is the Sanskrit **stem** plus a Telugu ending. Strip the Telugu ending, then add the Sanskrit one.
@@ -62,10 +62,30 @@ Some tatsama words changed meaning in Telugu. Reading the Gītā with the Telugu
 
 > [note] Telugu pronunciation of Sanskrit :: Telugu speakers pronounce Sanskrit very well compared with most Indian languages: aspirates, ఋ, ష, ణ and the long vowels survive in educated speech. Unit 1 lists the few habits to correct: జ్ఞ said as గ్న, short ఎ/ఒ, ఋ as రు, and dropping the visarga.
 
+## English is Sanskrit's distant cousin
+Because English and Sanskrit both descend from Proto-Indo-European, dozens of core English words are actually the **same ancient words** as their Sanskrit counterparts:
+
+| Sanskrit | English cousin | Meaning / connection |
+|---|---|---|
+| मातृ (माता) | mother (Latin *māter*) | తల్లి |
+| पितृ (पिता) | father (Latin *pater*; *p* → English *f*) | తండ్రి |
+| भ्रातृ (भ्राता) | brother | సోదరుడు |
+| दुहितृ (दुहिता) | daughter | కూతురు |
+| नामन् (नाम) | name | పేరు |
+| द्वौ, त्रयः | two, three | రెండు, మూడు |
+| अस्ति, सन्ति | is (*is* / Latin *est*, *sunt*) | ఉంది, ఉన్నాయి |
+| तिष्ठति (स्था) | stand, stay, state | నిలబడు |
+| पथ् (पन्थाः) | path | దారి |
+| मनस् (मनः) | mind (Latin *mens*) | మనస్సు |
+| नव, सम | new, same | కొత్త, సమానమైన |
+| बन्ध् (बन्धनम्) | bind, band, bond | కట్టు, బంధం |
+
+> [english] Your two-plank advantage :: **Telugu** gives you Sanskrit's **vocabulary** (ధర్మం, క్షేత్రం, ఆనందం, భక్తి) and **sentence flow** (putting the verb at the end). **English** shares Sanskrit's **Indo-European grammar habits**: pronoun cases (*he / him / his* = सः / तम् / तस्य), passive voice (*"was killed by"*), verb prefixes (*import / export / transport* = आहार / विहार / प्रहार), and *wh-* question words (*who, where, when* = कः, कुत्र, कदा). Whenever Telugu works differently from Sanskrit, English often works the same way — and vice versa!
+
 ## What this means for you
 1. **Vocabulary is mostly free.** Of the first hundred words in the Gītā, a Telugu speaker recognises most: धर्म, क्षेत्र, पुत्र, युद्ध, आचार्य, सेना, शङ्ख, रथ, धनुस्...
-2. **Grammar is the new part.** Sanskrit inflects nouns in 8 cases × 3 numbers and verbs in 10 tenses/moods × 3 persons × 3 numbers × 2 voices. Telugu agglutinates suffixes instead. Unit 2 shows how the two systems line up.
-3. **Telugu helps with sandhi and compounds.** Telugu has its own sandhis and compounds (సమాసాలు), and literary Telugu uses Sanskrit compounds and sandhis (సవర్ణదీర్ఘ, గుణ, వృద్ధి, యణాదేశ) directly. You learnt them at school.
+2. **Grammar is the new part.** Sanskrit changes a noun's ending for 8 cases × 3 numbers, and a verb's ending for 10 tenses/moods × 3 persons × 3 numbers. Telugu stacks separate suffixes onto a word; English puts helper words (*to, with, in, will, should*) in front. Unit 2 lines all three systems up clearly.
+3. **Everyday words already show you sandhi and compounds.** Even if you forgot every school rule, you already say దేవ + ఆలయం = **దేవాలయం** ("god-house" = temple), సూర్య + ఉదయం = **సూర్యోదయం** (sunrise), సు + ఆగతం = **స్వాగతం** (welcome), and తల్లి + తండ్రి = **తల్లిదండ్రులు** (parents). Those everyday words already contain Sanskrit's main sound-joining (sandhi) and word-joining (compound) patterns.
 
 @ex
 sa: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।

@@ -13,7 +13,11 @@ The 25 **sparśa** (touch) consonants form a grid. Rows are the place in the mou
 | తవర్గం · teeth (दन्त्य) | त త ta | थ థ tha | द ద da | ध ధ dha | न న na |
 | పవర్గం · lips (ओष्ठ्य) | प ప pa | फ ఫ pha | ब బ ba | भ భ bha | म మ ma |
 
-> [telugu] పరుషాలు, సరళాలు, స్థిరాలు :: Telugu grammar calls columns 1 పరుషాలు (క చ ట త ప) and column 3 సరళాలు (గ జ డ ద బ); the rest are స్థిరాలు. The Telugu గసడదవాదేశ సంధి turns పరుషాలు into సరళాలు (వాడు + కొట్టె → వాడు గొట్టె). Sanskrit has the same idea: column 1 ↔ column 3 in sandhi (वाक् + ईशः → वागीशः).
+> [english] Two physical tests: throat buzz and puff of air ::
+> **1. Hard (unvoiced) vs Soft (voiced):** Put two fingers on your throat. Say **क చ ट त प** (*k, ch, ṭ, t, p*) — no vibration. Now say **ग ज ड द ब** (*g, j, ḍ, d, b*) — your vocal cords buzz!
+> **2. Little breath (अल्पप्राण) vs Great breath (महाप्राण):** Hold your palm right in front of your lips. Say English *spin, skin, stop* — almost no puff of air hits your palm; those are Sanskrit **प, क, त**. Now say *pin, kin, top* with a strong puff of air — those approach **फ, ख, थ**. Note: Sanskrit **थ** (*tha*) and **ध** (*dha*) are NEVER English *th* as in *thin* or *this*! They are pure dental **त** / **द** released with a puff of breath, like *t-h* in *ant-hill* and *d-h* in *mad-house* (as in తెలుగు **కథ**, **ధర్మం**).
+
+> [telugu] పరుషాలు ("hard") and సరళాలు ("soft") in plain words :: Traditional Telugu grammar calls Column 1 **పరుషాలు** ("hard sounds": క చ ట త ప) and Column 3 **సరళాలు** ("soft/gentle sounds": గ జ డ ద బ). When you speak fast, a hard sound next to a soft vowel often softens automatically — as in spoken Telugu వాడు + కొట్టాడు → వాడు గొట్టాడు, or Sanskrit वाक् + ईशः → **वागीशः** (వాగీశుడు, "Lord of speech").
 
 > [memory] Say the grid down and across :: Across: hard, hard-breathy, soft, soft-breathy, nasal (క ఖ గ ఘ ఙ). Down: throat, palate, roof, teeth, lips (క చ ట త ప) — the mouth closing from back to front. Chant కచటతప, గజడదబ, ఙఞణనమ until they are automatic: sandhi rules are stated in these columns.
 

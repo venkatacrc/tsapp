@@ -30,7 +30,23 @@
 
 > [memory] DAG-VEST: the seven big new things :: **D**ual, **A**greement of adjectives, **G**enders by word; **V**oices (परस्मै / आत्मने), **E**nding tables for nouns and verbs, **S**andhi in writing, **T**en lakāras. If you can explain each of these seven to someone, you understand the core of Sanskrit grammar.
 
-## What helps you: features both share
+## Where English already works like Sanskrit (even when Telugu doesn't!)
+Whenever Telugu lacks a Sanskrit feature, check **English** — half the time English already works the Sanskrit way:
+
+| Feature Telugu lacks | English parallel | Sanskrit |
+|---|---|---|
+| No gender on the verb | *he came / she came* (same verb!) | सः आगच्छत् / सा आगच्छत् |
+| Habitual present ≠ future | *he does* vs *he will do* | करोति vs करिष्यति |
+| One word for both మనం and మేము | *we* | वयम् (dual आवाम्) |
+| Separate *"not"* instead of negative verb tables | *does **not** go* / ***do not** grieve* | **न** गच्छति / **मा** शुचः |
+| Everyday passive voice | *Rāvaṇa was killed **by Rāma*** | **रामेण** रावणः हतः |
+| Prefixes transforming one verb root | *im-port, ex-port, trans-port, sup-port* | आ-हार, वि-हार, प्र-हार, उप-हार |
+| Relative pronouns (*who, which, where, when*) | ***where** there is a will, **there** is a way* | **यत्र** कृष्णः **तत्र** विजयः |
+| Words ending in a consonant | *mind, world, speech* | भगवान्, जगत्, वाक् |
+
+> [english] Lean on both bridges :: Use **spoken Telugu** for vocabulary, word order (Subject–Object–Verb), chaining actions with చేసి (कृत्वा), and quoting with అని (इति). Use **English** for genderless verbs, passive sentences, *not* + verb, prefixes, and clear present-vs-future distinction. The next lesson (2.8) maps English rules to Sanskrit in detail.
+
+## What helps you from Telugu: features both share
 Not everything is new. These work the same way in both languages, so lean on your Telugu:
 
 | Shared feature | Telugu | Sanskrit |

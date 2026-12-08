@@ -21,7 +21,9 @@ Telugu commentaries on the Gītā and on Telugu poetry use the same four stages,
 7. **Set aside vocatives** (కృష్ణ, పార్థ) and particles (हि, च, तु, एव) and place them where they belong.
 8. **Write the anvaya**: subject → (adjectives) → object(s) and other kārakas → absolutives → verb. Relative clause first, then the main clause.
 
-> [memory] "Who did what to whom?" :: Ask కర్త ఎవరు? కర్మ ఏమి? క్రియ ఏమి? — the three questions of Telugu school grammar. They are exactly steps 1–3. Everything else hangs on these three.
+> [memory] "Who did what to whom?" :: Ask three plain questions first — ఎవరు? (who is the doer / **कर्ता**?), ఏమి / ఎవరిని? (what or whom / **कर्म**?), ఏం చేశాడు? (what action / **क्रिया**?). Those are steps 1–3, and every other word in the verse hangs on those three.
+
+> [english] Rearranging into Telugu order (SOV) vs English order (SVO) :: Once you write the **अन्वय** (prose order), reading in **Telugu** follows the anvaya almost left-to-right because both put the verb at the end (*Subject → Object → Verb*). To read smoothly in **English**, simply move the finite verb right after the subject (*Subject → Verb → Object → Prepositional phrases*): e.g. अहं तेषां योगक्षेमं वहामि → Telugu నేను వారి యోగక్షేమాన్ని వహిస్తాను → English *"I carry their welfare"*.
 
 > [warning] Agreement, not position :: In Telugu, an adjective sits right before its noun. In Sanskrit verse, अनन्याः (9.22) can be at the start and जनाः at the end of the line; they belong together because both are masculine nominative plural. Always match the endings.
 

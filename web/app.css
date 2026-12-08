@@ -156,6 +156,8 @@ main.scroll { overflow-y: auto; overscroll-behavior: contain; }
 .tip.memory .tip-kind { color: var(--purple); }
 .tip.telugu { border-color: var(--saffron); }
 .tip.telugu .tip-kind { color: var(--saffron); }
+.tip.english { border-color: var(--green); }
+.tip.english .tip-kind { color: var(--green); }
 .tip.compare { border-color: var(--blue); }
 .tip.compare .tip-kind { color: var(--blue); }
 .tip.sutra { border-color: #9b7a2f; }

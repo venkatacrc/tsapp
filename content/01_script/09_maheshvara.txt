@@ -63,7 +63,9 @@ The rule **इको यणचि** (6.1.77) reads: "इक् (i u ṛ ḷ) bec
 | ऋ | र् | पितृ + आज्ञा → पित्राज्ञा |
 | ऌ | ल् | ऌ + आकृतिः → लाकृतिः |
 
-> [telugu] యణాదేశ సంధి :: Telugu school grammar teaches this very rule as యణాదేశ సంధి: "ఇ ఉ ఋ లకు అసవర్ణములైన అచ్చులు పరమగునపుడు క్రమముగా య వ ర లు ఆదేశమగును". Now you know its Pāṇini form: इको यणचि.
+> [english] Pratyāhāras work like `[a-z]` ranges :: Just as computer shorthand writes `[a-z]` to mean "a through z", Pāṇini writes **अच्** ("from अ up to the marker च्") to mean "every vowel", and **हल्** ("from ह up to ल्") to mean "every consonant". And notice what **इको यणचि** describes phonetically: say English *"see it"* or *"go away"* without pausing — your mouth naturally inserts a *y* or *w* glide (*"see-y-it"*, *"go-w-away"*). In Sanskrit, इ itself turns into **य्** and उ turns into **व्**!
+
+> [telugu] Everyday Telugu words built by इको यणचि (యణాదేశ సంధి) :: You already say the results of this rule every day: అతి + అంతం = **అత్యంతం** ("very much", ఇ → య్), ప్రతి + ఏకం = **ప్రత్యేకం** ("special", ఇ → య్), సు + ఆగతం = **స్వాగతం** ("welcome", ఉ → व्), గురు + ఆజ్ఞ = **గుర్వాజ్ఞ** (ఉ → व्). In grammar books this glide rule is called **యణాదేశ సంధి** ("replacing with య, వ, ర, ల").
 
 @quiz
 q: What does the pratyāhāra अच् name?

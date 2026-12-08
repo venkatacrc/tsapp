@@ -8,31 +8,32 @@ Two or more words that are connected in meaning (समर्थः पदवि
 - पीतम् अम्बरं यस्य सः "he whose garment is yellow" → पीताम्बरः
 - रामः च लक्ष्मणः च "Rāma and Lakṣmaṇa" → रामलक्ष्मणौ
 
-> [compare] విగ్రహ వాక్యం = विग्रहवाक्यम् :: Your Telugu grammar asked you to give the విగ్రహ వాక్యం for every సమాసం: రాజు యొక్క భటుడు → రాజభటుడు (షష్ఠీ తత్పురుష). Sanskrit commentators do exactly this, in Sanskrit: राज्ञः पुरुषः इति राजपुरुषः (षष्ठीतत्पुरुषः). The whole unit is practice in writing विग्रहवाक्यs.
+> [compare] Unpacking a compound (విగ్రహ వాక్యం = विग्रहवाक्यम्) :: English makes compounds the exact same way — by dropping prepositions and endings: *"light of the sun"* → **sunlight**, *"made by hand"* → **handmade**. Unpacking a compound back into a plain phrase with the missing case endings restored is called a **विग्रहवाक्यम्** (విగ్రహ వాక్యం, "unpacking phrase"): **राज्ञः पुरुषः** (*"the king's man"*) → **राजपुरुषः**; spoken Telugu దేవుడి ఆలయం → **దేవాలయం**.
 
-## The four families
-> [memory] Who leads? :: पूर्वपदार्थप्रधानः अव्ययीभावः, उत्तरपदार्थप्रधानः तत्पुरुषः, उभयपदार्थप्रधानः द्वन्द्वः, अन्यपदार्थप्रधानः बहुव्रीहिः. "First member leads: avyayībhāva. Last leads: tatpuruṣa. Both lead: dvandva. Someone else leads: bahuvrīhi." Telugu: మొదటిది, చివరిది, రెండూ, మరొకటి.
+## The four families — matched to English and spoken Telugu
+> [memory] Who leads? :: पूर्वपदार्थप्रधानः अव्ययीभावः, उत्तरपदार्थप्रधानः तत्पुरुषः, उभयपदार्थप्रधानः द्वन्द्वः, अन्यपदार्थप्रधानः बहुव्रीहिः. "First member leads: avyayībhāva. Last leads: tatpuruṣa. Both lead: dvandva. Someone outside leads: bahuvrīhi." Telugu: మొదటిది, చివరిది, రెండూ, బయటిది.
 
-| Family | Which meaning leads | Example | Vigraha | Telugu |
+| Family | Which meaning leads | Sanskrit example | Unpacked (Vigraha) | Spoken Telugu & English parallel |
 |---|---|---|---|---|
-| अव्ययीभाव | the first (an indeclinable) | यथाशक्ति | शक्तिम् अनतिक्रम्य | శక్తి మేరకు |
-| तत्पुरुष (with कर्मधारय, द्विगु) | the last | राजपुरुषः | राज्ञः पुरुषः | రాజు యొక్క భటుడు |
-| द्वन्द्व | both / all | रामलक्ष्मणौ | रामः च लक्ष्मणः च | రాముడు, లక్ష్మణుడు |
-| बहुव्रीहि | something outside | पीताम्बरः | पीतम् अम्बरं यस्य सः | పచ్చని వస్త్రం గలవాడు (విష్ణువు) |
+| अव्ययीभाव | the first (turns whole into an adverb) | यथाशक्ति | शक्तिम् अनतिक्रम्य | శక్తి మేరకు — *as much as possible / daily* |
+| तत्पुरुष (incl. कर्मधारय, द्विगु) | the last (*a kind of* the last word) | राजपुरुषः | राज्ञः पुरुषः | రాజు గారి మనిషి — *king's-man, sunlight, blackboard* |
+| द्वन्द्व | both / all equally ("A and B") | रामलक्ष्मणौ | रामः च लक्ष्मणः च | రాముడూ లక్ష్మణుడూ — *Rāma-and-Lakṣmaṇa, bittersweet* |
+| बहुव्रीहि | someone **outside** ("one whose X is Y") | पीताम्बरः | पीतम् अम्बरं यस्य सः | పచ్చని వస్త్రం కలవాడు — *Yellow-robed One (like English "redhead", "barefoot")* |
 
-## Telugu school types and Sanskrit names
-| Telugu name | Sanskrit | Example |
-|---|---|---|
-| ప్రథమా … సప్తమీ తత్పురుష | द्वितीया- … सप्तमीतत्पुरुषः | గ్రామగతుడు, ధనహీనుడు, దేవాలయం |
-| నఞ తత్పురుష | नञ्तत्पुरुषः | అధర్మం, అనంతం |
-| విశేషణ పూర్వపద కర్మధారయ | विशेषणपूर्वपदकर्मधारयः | నీలోత్పలం, మహారాజు |
-| ఉపమాన పూర్వపద / ఉత్తరపద కర్మధారయ | उपमानपूर्वपद / उपमितकर्मधारयः | ఘనశ్యాముడు, పురుషసింహం |
-| సంభావనా పూర్వపద కర్మధారయ | सम्भावनापूर्वपदः | గంగానది, కృష్ణానది |
-| రూపక సమాసం | रूपककर्मधारयः / मयूरव्यंसकादि | విద్యాధనం, పాదపద్మం |
-| ద్విగు | द्विगुः | త్రిలోకాలు, పంచవటి |
-| ద్వంద్వ | द्वन्द्वः | రామలక్ష్మణులు, తల్లిదండ్రులు |
-| బహువ్రీహి | बहुव्रीहिः | చక్రపాణి, నీలకంఠుడు |
-| అవ్యయీభావ | अव्ययीभावः | యథాశక్తి, ప్రతిదినం |
+> [english] The 5-second English test for Karmadhāraya vs Bahuvrīhi: *"red head"* vs *"redhead"* :: In English, a **red head** is a head that is red (the second word leads → **कर्मधारय** / **तत्पुरुष**, like पीतम् अम्बरम् *"yellow cloth"*). A **redhead** (or *blue-eyed, lion-hearted, paperback*) is NOT a head — it is **a person whose head is red** (points to someone outside → **बहुव्रीहि**, like पीताम्बरः *"He whose robe is yellow = Viṣṇu"*!).
+
+## Compound types at a glance (no school memory needed)
+| Traditional name | Sanskrit | Plain meaning | Everyday Telugu / English examples |
+|---|---|---|---|
+| విభక్తి తత్పురుష (2nd–7th) | द्वितीया- … सप्तमीतत्पुरुषः | first word relates by *"to / by / for / from / of / in"* | దేవాలయం (*temple of God*), *handmade, sunlight* |
+| నఞ తత్పురుష | नञ्तत्पुरुषः | negative prefix अ- / अन्- (*un-, non-, in-*) | అధర్మం (*un-righteousness*), అనంతం (*end-less*) |
+| విశేషణ కర్మధారయ | विशेषणपूर्वपदकर्मधारयः | adjective + noun (referring to one thing) | మహారాజు (*great-king*), *blackboard, highway* |
+| ఉపమాన కర్మధారయ | उपमान / उपमितकर्मधारयः | simile ("cloud-dark", "man-tiger") | ఘనశ్యాముడు (*cloud-dark*), పురుషసింహం (*lion of a man*) |
+| రూపక కర్మధారయ | रूपककर्मधारयः | metaphor ("X *is* Y": wealth of learning) | విద్యాధనం (*learning-wealth*), పాదపద్మం (*lotus-foot*) |
+| ద్విగు | द्विगुः | number + noun group (*tri-angle, trilogy*) | త్రిలోకాలు (*three-worlds*), పంచవటి (*five-banyans*) |
+| ద్వంద్వ | द्वन्द्वः | A and B paired (*mother-and-father*) | తల్లిదండ్రులు, రామలక్ష్మణులు, సుఖదుఃఖాలు |
+| బహువ్రీహి | बहुव्रीहिः | *"one whose X is Y"* (*blue-throated, wheel-in-hand*) | చక్రపాణి, నీలకంఠుడు, *redhead, four-armed* |
+| అవ్యయీభావ | अव्ययीभावः | adverbial phrase (*day by day, according to power*) | ప్రతిదినం (*daily*), యథాశక్తి |
 
 > [warning] వైరి సమాసం :: Telugu grammar treats a compound that joins a Sanskrit word and a native Telugu word with Sanskrit rules as a fault (వైరి సమాసం); say రాజపుత్రుడు (all Sanskrit) or రాజుకొడుకు (Telugu style). Sanskrit has no such problem, since all members are Sanskrit, but the habit helps: in a Sanskrit compound, every member is a bare Sanskrit stem.
 

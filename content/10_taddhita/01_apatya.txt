@@ -64,6 +64,8 @@ The same suffixes make adjectives meaning "of, related to, devoted to":
 
 > [memory] Modern Telugu coins them freely :: సామాజిక, ఆర్థిక (from అర్థ), రాజకీయ (from రాజక + ఈయ), ఆధునిక (from అధునా), వైజ్ఞానిక (from విజ్ఞాన): all taddhitas with vṛddhi and -इक / -ईय. Once you know the rule, you can analyse every newspaper headline.
 
+> [english] Patronymics (*Johnson*) and *-ic / -al* adjectives (*Vedic, solar, mental*) :: Sanskrit taddhita suffixes cover two everyday English patterns: (1) family names like *John**son*** or *MacDonald* ("son/descendant of" = **वासुदेवः** *son of Vasudeva*, **कौन्तेयः** *son of Kuntī*), and (2) English **-ic / -al / -ar / -an** adjectives made from nouns: *Veda → Ved**ic*** (**वैदिकः**), *history → histor**ical*** (**ऐतिहासिकः**), *sun → sol**ar*** (**सौरः**), *mind → ment**al*** (**मानसः**).
+
 @ex gita:1:41
 note: वार्ष्णेय "O descendant of Vṛṣṇi": ढक् (-एय) with vṛddhi (वृ → वा). कुलस्त्रियः "women of the family": ṣaṣṭhī tatpuruṣa.
 @end

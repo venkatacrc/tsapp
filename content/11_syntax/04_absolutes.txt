@@ -14,6 +14,8 @@ When one action marks the time or circumstance of another, and the two have **di
 
 > [compare] Telugu -గా, -తుండగా, -ఇతే :: Telugu marks the clause on the verb (వెళ్ళగా, వస్తుండగా, వెళ్ళాక) and keeps the subject in the 1st case (రాముడు). Sanskrit marks both subject and participle with the 7th case (रामे गते). Translate by putting the Sanskrit subject back in the Telugu 1st case and adding -గా.
 
+> [english] Exact English parallel: *"The sun having risen… / Weather permitting…"* :: English has this exact construction (called the *nominative absolute*): *"The sun having risen, the boy gets up"* (**सूर्ये उदिते** बालः उत्तिष्ठति), *"All things being so"* (**एवं सति**), *"The battle having begun"* (**प्रवृत्ते शस्त्रसम्पाते**). Whenever you see two words side by side in the **7th case** — one a noun, one a participle — translate them into English with **"When / While [noun] [verb]…"**! And the 6th-case absolute (**रुदतः पुत्रस्य**) translates cleanly as **"Even while / Despite [his son weeping]…"**.
+
 ## Which participle?
 | Time relation | Participle | Example | Telugu |
 |---|---|---|---|

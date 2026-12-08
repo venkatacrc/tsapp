@@ -4,6 +4,8 @@
 ## The rule and the verse
 > [memory] उपसर्गेण धात्वर्थो बलादन्यत्र नीयते । प्रहाराहारसंहारविहारपरिहारवत् :: "A prefix forcibly carries the root's meaning elsewhere, as in प्रहार, आहार, संहार, विहार, परिहार." All five words are हृ (carry) + a prefix + the -अ noun suffix. Telugu uses all five: ప్రహారం, ఆహారం, సంహారం, విహారం, పరిహారం.
 
+> [english] Exact English parallel: *im-port, ex-port, trans-port, sup-port, re-port* :: Look at what Latin prefixes do in English to *-port* ("carry"): **im**port (bring in), **ex**port (carry out), **trans**port (carry across), **sup**port (carry from under), **de**port (send away). Sanskrit upasargas do the exact same thing to **हृ** ("carry/take"): **आ**-हार (bringing in = food), **वि**-हार (carrying oneself about = roaming), **प्र**-हार (striking forth = blow), **सम्**-हार (gathering/destroying), **उप**-हार (offering brought near = gift). Even several prefixes are Indo-European cousins: **प्र-** = *pro-*, **सम्-** = *sym- / con-*, **परि-** = *peri-*, **उप-** = *sub- / hypo-*, **अति- / अधि-** = *trans- / super-*!
+
 Pāṇini calls them उपसर्ग when they are joined to a verb (उपसर्गाः क्रियायोगे 1.4.59). They always come before the root, and the augment and reduplication come after them (उप + अ + विशत् → उपाविशत्).
 
 ## All twenty-two

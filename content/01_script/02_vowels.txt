@@ -2,7 +2,7 @@
 @summary The thirteen Sanskrit vowels, their signs in both scripts, short and long, the diphthongs, and the vowels Telugu has but Sanskrit lacks.
 
 ## హ్రస్వం, దీర్ఘం, ప్లుతం
-Sanskrit measures vowels in **mātrās** (beats). A short vowel (హ్రస్వం, ह्रस्वः) is one mātrā, a long one (దీర్ఘం, दीर्घः) is two, and a prolonged vowel (ప్లుతం, प्लुतः), used in calling out and in Vedic chant, is three. Telugu uses exactly the same terms.
+Sanskrit measures vowels in **mātrās** (beats, like claps in music). A **short vowel** (హ్రస్వం, ह्रस्वः) lasts one beat, a **long vowel** (దీర్ఘం, दीर्घः) lasts two beats, and a **prolonged vowel** (ప్లుతం, प्लुतः — used when calling someone from afar, like *"Rāmāāā!"*, or in Vedic chant) lasts three. You hear the 1-beat vs 2-beat contrast in everyday Telugu pairs: **గది** (room, short అ) vs **గాది** (throne, long ఆ), **కల** (dream) vs **కాలం** (time), **గుడి** (temple) vs **గూడు** (nest).
 
 > [sutra] ऊकालोऽज्झ्रस्वदीर्घप्लुतः (1.2.27) :: A vowel lasting one, two or three times the time of the sound "u" is called hrasva, dīrgha or pluta.
 
@@ -38,7 +38,9 @@ Sanskrit measures vowels in **mātrās** (beats). A short vowel (హ్రస్
 
 This table is the heart of vowel sandhi (Unit 8), and the reason ए and ओ are counted long: they are two vowels fused.
 
-> [telugu] గుణ, వృద్ధి సంధులు :: Your school Telugu grammar already teaches these as Sanskrit sandhis used in Telugu: గుణసంధి (అ + ఇ = ఏ, అ + ఉ = ఓ, అ + ఋ = అర్) and వృద్ధిసంధి (అ + ఏ = ఐ, అ + ఓ = ఔ). They are exactly Pāṇini's rules.
+> [english] Short vs long, and how two vowels fuse into one :: Compare English *ship* vs *sheep* (इ vs ई), *pull* vs *pool* (उ vs ऊ), and *hut* vs *father* (अ vs आ). For the four **diphthongs** (సంధ్యక్షరాలు = "blended vowels"), try saying *"a-i"* quickly without stopping — your tongue slides naturally into **ए** (like *ay* in *day*) or **ऐ** (like *ai* in *aisle* / *buy*). Say *"a-u"* quickly and your lips round into **ओ** (*go*) or **औ** (*cow*).
+
+> [telugu] Everyday words already show these vowel blends :: Even without knowing sandhi names, you already say these blends in common Telugu words: దేవ + ఇంద్రుడు = **దేవేంద్రుడు** (అ + ఇ → ఏ), సూర్య + ఉదయం = **సూర్యోదయం** (అ + ఉ → ఓ), ఏక + ఏక = **ఏకైక** ("one and only", అ + ఏ → ఐ). Sanskrit grammar simply calls the ए / ओ step **गुण** (guṇa) and the wider ऐ / औ step **वृद्धि** (vṛddhi).
 
 ## ऋ — the vowel r
 ऋ is a **vowel**: a syllabic r, sounded as the core of a syllable. Southern traditions, including most Telugu pandits and vedic reciters, say it as a short రు (కృష్ణ ≈ క్రుష్ణ); the north says रि (क्रिष्ण). Both are traditional. What matters is that it stays **short** and counts as **one vowel**: kṛ-ṣṇa is two syllables, and the కృ syllable is light (one mātrā), which matters for metre.

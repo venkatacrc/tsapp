@@ -2,7 +2,7 @@
 @summary The stem classes, the 21 endings and how each class reshapes them, the forms that always coincide, and a reverse table for recognising any ending in a verse. Learn the system once and every new table is just a variation.
 
 ## Stem + ending
-Every Sanskrit noun has a **stem** (प्रातिपदिकम्, what the dictionary lists) and takes one of 21 endings (सुप्). The **last sound of the stem** decides the class. Traditional Telugu teachers name a word by its class: "రామశబ్దః అకారాంతః పుంలింగః" — "the word rāma: a-final, masculine". That name tells you the whole table.
+Every Sanskrit noun has a **stem** (प्रातिपदिकम् — the base word listed in a dictionary, before any case ending) and takes one of 21 endings (सुप्). The **last sound of the stem** decides which table it follows. Traditional teachers state a noun's ID card in three words: "రామశబ్దః అకారాంతః పుంలింగః" — literally *"the word Rāma: ending in 'a' (అకార + అంతః), masculine"*. Once you know its final sound and its gender, you know the whole table.
 
 | Class | Masculine | Feminine | Neuter | Lesson |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Every Sanskrit noun has a **stem** (प्रातिपदिकम्, what t
 | अस्, इस्, उस् | (चन्द्रमस्) | (अप्सरस्) | मनस्, हविस्, धनुस् | 4.9 |
 | others | पुंस्, श्वन्, पथिन्, सखि, पति | वाच्, दिश् | अहन्, अक्षि | 4.10 |
 
-> [memory] अजन्त and हलन्त :: Stems ending in a vowel are **अजन्त** (అజంత); stems ending in a consonant are **हलन्त** (హలంత). Telugu grammar uses the same words. Vowel stems are 80% of what you will read, and राम / वन / रमा alone are about half.
+> [memory] अजन्त (vowel-ending) and हलन्त (consonant-ending) :: Remember from Lesson 1.9 that **अच्** means "vowel" and **हल्** means "consonant", while **अन्त** means "end". So **अजन्त** (అజంత = अच् + अन्त) simply means a stem ending in a **vowel** (राम, नदी, गुरु), and **हलन्त** (హలంత = हल् + अन्त) means a stem ending in a **consonant** (जगत्, राजन्, मनस्). Vowel stems make up 80% of what you will read, and राम / वन / रमा alone are about half.
 
 ## The forms that always coincide
 These hold for **every** noun class, so you only have to learn them once:
@@ -59,6 +59,9 @@ When you meet a word in a verse, look at its end:
 | -ए, -औ, -इ, -आम् | 7 sg. | रामे, हरौ, आत्मनि, रमायाम् |
 | -सु, -षु | 7 pl. | रामेषु, नदीषु, मनःसु |
 | -भ्याम् | 3, 4 or 5 dual | रामाभ्याम् |
+
+> [english] Quick English & spoken-Telugu key for the numbers 1–8 :: Whenever this unit writes "3 sg." or "6 pl.", translate the case number straight into an English preposition or spoken-Telugu tail:
+> **1** = Subject (*who/what* does the verb) · **2** = Object (*whom/what*, or *to* a destination: -ని / -కి) · **3** = *with / by* (-తో / -చేత) · **4** = *to* (recipient) / *for* (-కి / -కోసం) · **5** = *from / than / because of* (-నుండి / -కంటే / -వల్ల) · **6** = *of / -'s* (రాముడి…) · **7** = *in / on / at / among* (-లో) · **8** = *O …!* (calling out).
 
 > [warning] One ending, several cases :: -ः ends 1 sg. (रामः), 5/6 sg. (हरेः, गुरोः), 1 pl. (रामाः), 2 pl. feminine (मतीः) and more. Decide by context: which word is the verb's subject, which is "of" or "from" something? In a verse, first find the verb, then its subject (1st case), then the rest.
 

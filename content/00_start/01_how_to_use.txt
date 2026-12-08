@@ -5,7 +5,7 @@
 This course climbs from what you already know to what you want to read. Every step uses the one below it, so go in order the first time; later, jump around freely.
 
 1. **అక్షరమాల · Script and sounds.** Telugu and Devanagari are sister scripts with the same alphabet order. You will read Devanagari in a day, and learn exactly which Telugu letters Sanskrit does not use (ఎ, ఒ, ఱ…) and which sounds a Telugu speaker must adjust.
-2. **రెండు భాషల వంతెన · The bridge.** How Telugu grammar works (the way Chinnaya Sūri's బాలవ్యాకరణం taught it) set side by side with Sanskrit grammar: genders, cases, verbs and sentences. Then two lessons that list what only Telugu has and what only Sanskrit has.
+2. **రెండు భాషల వంతెన · The bridge (spoken Telugu + English).** How everyday spoken Telugu and English map onto Sanskrit grammar: genders, cases, verbs and sentences — without assuming you remember school Telugu grammar. Then what only Telugu has, what only Sanskrit has, and a full English-to-Sanskrit rule map.
 3. **మొదటి వాక్యాలు · First sentences.** Everyday spoken Sanskrit: introducing yourself, home, food, time, requests and short dialogues.
 4. **Nouns, pronouns, numbers, verbs, participles.** Every declension class and every tense and mood (లకారం), with full tables, each one tied to a Gītā or Sahasranāmam line where it appears.
 5. **సంధి, సమాసం, తద్ధితం, అవ్యయం.** Joining sounds, compounds, secondary suffixes and indeclinables: the tools that make stotra lines look impossible until you can take them apart.
@@ -13,10 +13,17 @@ This course climbs from what you already know to what you want to read. Every st
 7. **శ్లోక పఠనం · Readers.** Graded readings from subhāṣitas to the Gītā, the Viṣṇu Sahasranāmam and the stotras, each read the traditional Telugu way: పదచ్ఛేదం → అన్వయం → ప్రతిపదార్థం → తాత్పర్యం.
 8. **జ్ఞాపకం · Memory.** Techniques, cheat sheets and a study plan.
 
-## The boxes you will see
-> [telugu] తెలుగులో :: How the same idea works in Telugu. Start from here: it is the part you already know.
+## Forgot school Telugu grammar? You don't need it
+Many native Telugu speakers speak and read Telugu effortlessly, yet forgot school grammar terms like విభక్తులు, సమాసాలు or యణాదేశ సంధి years ago. This course never assumes you remember them:
+- **Spoken Telugu comes first.** Every grammar idea starts from plain sentences you actually say at home — రాముడికి ఇచ్చాను ("I gave to Rāma"), తిని వెళ్ళాడు ("having eaten, he left"), ఇంటి లోపల ("inside the house"). Whenever a traditional Telugu grammar term appears, it is explained in plain words right there.
+- **English is your second bridge.** While Telugu gives you thousands of Sanskrit words and natural sentence order, **English is actually related to Sanskrit** (both are Indo-European languages). English pronoun shifts (*he / him / his*), prepositions (*with, for, from, of, in*), passive sentences (*"was killed by"*), prefixes (*import / export / transport*) and compounds (*redhead, bittersweet*) map directly onto Sanskrit rules.
 
-> [compare] Telugu ↔ Sanskrit :: A direct comparison, often a trap where Telugu habit gives the wrong Sanskrit.
+## The boxes you will see
+> [telugu] తెలుగులో :: How the same idea works in everyday spoken Telugu (with any traditional term explained simply). Start from here: you already say it naturally.
+
+> [english] English ↔ Sanskrit :: How the same rule works in English — pronouns, prepositions, auxiliary verbs, prefixes, word order and shared Indo-European roots.
+
+> [compare] Telugu / English ↔ Sanskrit :: A direct comparison, often a trap where Telugu or English habit gives the wrong Sanskrit.
 
 @nocards
 > [memory] Memory aid :: A trick, rhyme, chant or picture to make a rule stick. Every titled memory aid also becomes a flash card.

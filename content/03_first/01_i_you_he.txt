@@ -30,6 +30,8 @@ Take the stem **पठ** (read) and add these endings. This set (भ्वाद
 
 > [telugu] Telugu endings to compare :: Telugu: చదువుతాడు / చదువుతావు / చదువుతాను, plural చదువుతారు / చదువుతారు / చదువుతాము. Telugu has 3 + 3 forms plus gender (చదువుతుంది); Sanskrit has 3 × 3 = 9 and no gender.
 
+> [english] One Sanskrit present = two English presents :: English splits *"he reads"* (habit) from *"he is reading"* (right now). Sanskrit **पठति** covers **both**! Never add अस्ति ("is") to translate *"is reading"* — अहं पठामि alone means *"I read"* and *"I am reading"*. Also remember that **प्रथम** in the table is English **3rd person** (*he/she/it*), while **उत्तम** is English **1st person** (*I/we*).
+
 ## Everyday verbs
 | Sanskrit | Telugu | Root |
 |---|---|---|

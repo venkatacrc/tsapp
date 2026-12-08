@@ -10,6 +10,10 @@
 
 > [compare] Telugu -బడు :: Telugu has a passive (చంపబడ్డాడు, చెప్పబడింది), but it sounds bookish; spoken Telugu prefers the active. Sanskrit authors switch to the passive freely, especially with the past participle (मया कृतम् "నాచే చేయబడింది" = "I did it"). When you translate into Telugu, turning Sanskrit passives back into actives often gives the most natural sentence.
 
+> [english] English passive is your exact blueprint for कर्मणि — except in भावे! ::
+> • **कर्मणि (with an object)** matches English word for word: *"Rāma kills Rāvaṇa"* → *"Rāvaṇa **is killed by Rāma***" = **रामेण** (*by Rāma*, 3rd) **रावणः** (*Rāvaṇa*, 1st) **हन्यते** (*is killed*). Even *"I am remembered by them"* works: तैः **अहं स्मर्ये** (1st-person passive verb agreeing with अहम्!).
+> • **भावे (intransitive verbs like sleep, stand, laugh)** has NO English passive (*"it is slept by him"* is impossible in English). Whenever you see a 3rd-case person with a 3rd-singular passive of an intransitive verb (**तेन सुप्यते**, **मया हसितम्**), translate straight into an active English sentence: *"He sleeps"*, *"I laughed"*.
+
 ## Making the passive stem
 Weak root + **य** (यक्, 3.1.67) + **ātmanepada** endings, in every class:
 

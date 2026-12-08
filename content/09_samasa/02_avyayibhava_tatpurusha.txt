@@ -1,5 +1,5 @@
 @title అవ్యయీభావ, తత్పురుష · Avyayībhāva and tatpuruṣa
-@summary Avyayībhāva: indeclinable + noun = adverb (యథాశక్తి, ప్రతిదినం, ఉపకృష్ణం). Tatpuruṣa: the first member stands in some case relation to the last (దేవాలయం = దేవస్య ఆలయః). The six case-tatpuruṣas with Telugu school examples, the negative नञ्, and the upapada and prādi types.
+@summary Avyayībhāva: indeclinable + noun = adverb (యథాశక్తి, ప్రతిదినం, *daily, lifelong*). Tatpuruṣa: the first member stands in a preposition/case relation to the last (దేవాలయం = దేవస్య ఆలయః, *sunlight, handmade*). The six case-tatpuruṣas, the negative नञ् (*un- / non-*), and upapada compounds.
 
 ## अव्ययीभाव
 The first member is an indeclinable (prefix or particle); the compound is itself an indeclinable adverb, usually neuter in -म् (अव्ययीभावश्च 2.4.18).
@@ -22,16 +22,16 @@ The first member is an indeclinable (prefix or particle); the compound is itself
 ## तत्पुरुष: the case compounds
 The first member is in some case relation to the last; the last member leads (the compound is a kind of the last member).
 
-| Type | Vigraha | Compound | Telugu school example |
+| Type | Vigraha | Compound | Spoken Telugu & English parallel |
 |---|---|---|---|
-| द्वितीया (2nd) | कृष्णं श्रितः | कृष्णश्रितः | గ్రామగతుడు (గ్రామాన్ని పొందినవాడు) |
-| तृतीया (3rd) | गुणैः युक्तः | गुणयुक्तः | ధనహీనుడు (ధనం చేత హీనుడు) |
-| चतुर्थी (4th) | यूपाय दारु | यूपदारु | భూతబలి (భూతాల కొరకు బలి) |
-| पञ्चमी (5th) | चोरात् भयम् | चोरभयम् | చోరభయం (చోరుల వల్ల భయం) |
-| षष्ठी (6th) | राज्ञः पुरुषः | राजपुरुषः | దేవాలయం (దేవుని యొక్క ఆలయం) |
-| सप्तमी (7th) | सभायां पण्डितः | सभापण्डितः | యుద్ధనిపుణుడు (యుద్ధంలో నిపుణుడు) |
+| द्वितीया (2nd) | कृष्णं श्रितः | कृष्णश्रितः | గ్రామాన్ని చేరిన (గ్రామగతుడు) — *refuge-seeking (in Kṛṣṇa)* |
+| तृतीया (3rd) | गुणैः युक्तः | गुणयुक्तः | గుణాలతో కూడిన / ధనహీనుడు — ***hand**-made (made **by** hand)* |
+| चतुर्थी (4th) | यूपाय दारु | यूपदारु | పూజ కోసం గది / భూతబలి — ***book**-shelf (shelf **for** books)* |
+| पञ्चमी (5th) | चोरात् भयम् | चोरभयम् | దొంగల వల్ల భయం — *stage-fright (fear **from** the stage)* |
+| षष्ठी (6th) | राज्ञः पुरुषः | राजपुरुषः | దేవుడి ఆలయం (దేవాలయం) — ***sun**-light (light **of** the sun)* |
+| सप्तमी (7th) | सभायां पण्डितः | सभापण्डितः | యుద్ధంలో నిపుణుడు — ***street**-smart (smart **in** the street)* |
 
-> [memory] Telugu vibhakti words decode the type :: Put the Telugu case marker between the two members and see which fits: దేవుని **యొక్క** ఆలయం (షష్ఠీ), ధనం **చేత** హీనుడు (తృతీయా), చోరుల **వల్ల** భయం (పంచమీ), యుద్ధం**లో** నిపుణుడు (సప్తమీ). The marker you need names the tatpuruṣa.
+> [english] English prepositions decode every Tatpuruṣa :: Unpack any two-word compound with an English preposition (or spoken Telugu word) between the parts: *light **of** the sun* → **6th (षष्ठी)**; *made **by** hand* → **3rd (तृतीया)**; *wood **for** a post* → **4th (चतुर्थी)**; *fear **from** thieves* → **5th (पञ्चमी)**; *expert **in** the assembly* → **7th (सप्तमी)**. And **नञ् तत्पुरुष** below (**अ-** before a consonant, **अन्-** before a vowel) is the direct Indo-European cousin of English **un- / in- / a- / an-** (*अ-सत्यम् = un-truth, अन्-अन्तः = end-less, अ-मृतम् = im-mortal / ambrosia*)!
 
 ### Tatpuruṣas in the Gītā and stotras
 | Compound | Vigraha | Type |

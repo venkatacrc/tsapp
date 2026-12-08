@@ -11,6 +11,8 @@
 
 > [compare] Telugu: one form, many jobs :: వెళ్ళాడు translates all of अगच्छत्, जगाम, अगमत् and गतवान्. In practice: narrative texts (the epics, the Gītā's frame) use लिट् (उवाच) and लङ् (अब्रवीत्); dialogue often uses participles (गतवान्) or the aorist. When reading, you only need to recognise them; when writing, गतवान् / गतवती is the easiest past.
 
+> [english] English *went / had gone / has gone* — and strong verbs like *sing → sang* :: In English, all three past lakāras usually translate cleanly to the **simple past** (*"he said, they did, he sat down"*), or **present perfect** (*"I have heard"* = अश्रौषम् / श्रुतवान्). Notice too why लिट् changes the root vowel (**गम् → जगाम, दृश् → ददर्श, विद् → वेद**): it is the very same Indo-European vowel-shift (*ablaut*) that gives English strong verbs like *sing → sang → sung*, *drive → drove*, and *see → saw*!
+
 ## The augment अ (आगम)
 लङ्, लुङ् and लृङ् put **अ** before the root (अट्, 6.4.71). If the root begins with a vowel, the augment combines with it by vṛddhi (आट्, 6.4.72):
 

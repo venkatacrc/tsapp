@@ -24,6 +24,12 @@ Pāṇini: तत्पुरुषः समानाधिकरणः कर�
 
 > [memory] "Same thing" test :: Ask: are the two words the same thing? नीलम् उत्पलम्: the blue thing *is* the lotus → karmadhāraya. राज्ञः पुरुषः: the king *is not* the man → ordinary tatpuruṣa. पुरुषव्याघ्रः: the man *is (like)* a tiger → karmadhāraya (उपमित).
 
+> [english] Every Karmadhāraya & Dvigu type exists in everyday English ::
+> • **Adjective + Noun:** *blackboard, highway, nobleman* = **नीलोत्पलम्** (*blue-lotus*), **महाराजः** (*great-king*).
+> • **Simile (*X-like Y*):** *snow-white, ice-cold, pitch-dark* = **घनश्यामः** (*cloud-dark*); *man-mountain, tiger of a man* = **पुरुषव्याघ्रः**.
+> • **Metaphor (*X is Y*):** *the ocean of life, wealth of wisdom* = **संसारसागरः, विद्याधनम्**.
+> • **Dvigu (number + group):** *triangle, trilogy, pentagon, decade* = **त्रिलोकी** (*the three-world set*), **पञ्चवटी** (*grove of five banyans*), **सप्ताहः** (*seven-day week*).
+
 > [warning] Which comes first in a comparison? :: Standard first (घनश्यामः "dark as a cloud": घन is the standard) uses the shared quality as the second member. Compared-thing first (पुरुषव्याघ्रः) puts the standard (tiger) second and drops the quality. Epithets in the Gītā (पुरुषर्षभ, भरतर्षभ, नरपुङ्गव, पुरुषव्याघ्र, कुरुनन्दन) are mostly the second type.
 
 ## Stem changes inside compounds (समासान्त)

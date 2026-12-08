@@ -12,6 +12,12 @@
 
 > [memory] -त्व and -ता are interchangeable :: Pāṇini gives both for "the state of being X" (तस्य भावस्त्वतलौ 5.1.119): समत्वम् = समता, देवत्वम् = देवता (but देवता usually means "deity"). The vṛddhi-य forms are more idiomatic for some words: वैराग्यम्, not विरागत्वम्.
 
+> [english] Quick English suffix map for this lesson ::
+> • **-त्व / -ता / vṛddhi + -य** = English **-ness / -ity / -hood** (*समत्वम् = sameness / equanimity, मनुष्यत्वम् = manhood / humanity, मधुर → माधुर्यम् = sweetness*).
+> • **-मत् / -वत् / -इन्** = English **-ful / -ous / -y** (*बलवान् = powerful, बुद्धिमान् = insightful, धनी = wealthy*).
+> • **-मय** = English **-en / full of** (*स्वर्णमयः = golden, आनन्दमयः = blissful*).
+> • **-धा / -शः / -कृत्वः** = English **-fold / by …s / … times** (*त्रिधा = threefold, सहस्रशः = by thousands*).
+
 ## "Having X": possessives
 | Suffix | Use | Examples | Telugu |
 |---|---|---|---|

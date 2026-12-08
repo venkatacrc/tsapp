@@ -57,6 +57,11 @@ The simple future (लृट्) adds **-स्य-** (often **-इष्य-**)
 
 > [memory] స్య = will :: Spot -ष्य- or -स्य- in the middle of a verb and it is future: भविष्यति, करिष्यामि, मोक्षयिष्यामि (Gītā 18.66), लप्स्यसे. Telugu needs context to tell చేస్తాను "I do" from "I will do"; Sanskrit marks the future.
 
+> [english] How these three shortcuts match English ::
+> • **गतवान् / गतवती** = English simple past or present perfect (*"went / has gone"*). Unlike English *went*, it shows gender just like Telugu వెళ్ళాడు / వెళ్ళింది, and works for *I, you* and *he/she* without changing person!
+> • **गच्छति स्म** = English *"used to go / would go"* in stories.
+> • **गमिष्यति** (`-स्य- / -ष्य-`) = English *"will go / shall go"* — clearer than spoken Telugu వెళ్తాను, which covers both habitual present and future.
+
 @ex gita:18:73
 note: नष्टः मोहः "delusion (is) destroyed", स्मृतिः लब्धा "memory (is) regained": past participles agreeing with masculine मोहः and feminine स्मृतिः.
 note: स्थितः अस्मि "I stand": participle + अस्मि.

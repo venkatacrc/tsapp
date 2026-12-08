@@ -2,7 +2,7 @@
 @summary Consonant stems that end in त्/द्: मरुत्, जगत्; the possessive -वत् / -मत् (भगवान्, श्रीमान्, बुद्धिमान्); present participles (गच्छन्); and the very common -इन् stems (योगी, ज्ञानी, देही, स्वामी).
 
 ## The plain consonant pattern: मरुत्
-Consonant stems add the basic endings almost unchanged. Before consonant endings (-भ्याम्, -भिः, -भ्यः) त् becomes द्; before -सु it stays त्.
+**హలంత శబ్దాలు** (हलन्त = "consonant-ending words") are nouns whose dictionary stem ends in a pure consonant without a trailing vowel — just like English words (*wind, world, king*), though Telugu always pads them with -ఉ or -డు (జగత్తు, భగవంతుడు). Because there is no stem vowel to merge with, consonant stems attach Pāṇini's basic endings almost unchanged. Before consonant endings (-भ्याम्, -भिः, -भ्यः) त् softens to द्; before -सु it stays त्.
 
 | విభక్తి | ఏకవచనం | ద్వివచనం | బహువచనం |
 |---|---|---|---|
@@ -36,6 +36,8 @@ Possessive adjectives: भगवत् (having fortune), श्रीमत्, 
 Feminine: **भगवती**, **श्रीमती**, **बुद्धिमती** (नदी pattern). Neuter: भगवत् भगवती भगवन्ति.
 
 > [telugu] -మంతుడు, -వంతుడు :: Telugu బుద్ధిమంతుడు, గుణవంతుడు, భాగ్యవంతుడు, హనుమంతుడు are built on the strong stem -मन्त् / -वन्त् + Telugu -ఉడు. Sanskrit nominatives: बुद्धिमान्, गुणवान्, भाग्यवान्, हनुमान्. Telugu శ్రీమతి = Sanskrit श्रीमती.
+
+> [english] English *-ful / -ous* and *-ant / -ent* :: Sanskrit **-वत् / -मत्** does the exact job of English **-ful / -ous** (*बलवान् = powerful, गुणवान् = virtuous, धनवान् = wealthy*). And in the next section, notice the present participle stem **गच्छन्त्-** ("going"): that **-अन्त्** suffix is the Indo-European cousin of Latin/English **-ant / -ent** (*curr-ent* "running", *pleas-ant* "pleasing", *pres-ent* "being there" = **सन्त् / सन्**!).
 
 > [memory] Strong five, weak the rest :: The **strong cases** are 1 sg./du./pl. and 2 sg./du. ("the first five"). Many consonant stems have a longer stem there: भगवन्त्-, राजान्-, आत्मान्-. All other cases use the short stem: भगवत्-, राज्ञ्-, आत्मन्-. This one idea explains most consonant declensions.
 

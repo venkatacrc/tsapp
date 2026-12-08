@@ -1,5 +1,5 @@
 @title లఘు గురువులు, గణాలు · Light and heavy syllables, the eight gaṇas
-@summary Every Sanskrit metre is a pattern of light (ల, ।) and heavy (గ, ऽ) syllables. The rules for deciding which is which (the same as Telugu ఛందస్సు, with two differences), the eight three-syllable gaṇas and the Telugu mnemonic యమాతారాజభానసలగం, and how to scan a line.
+@summary Every Sanskrit metre is a musical pattern of 1-beat light (ల, ।) and 2-beat heavy (గ, ऽ) syllables. How syllable weight works (and how it differs from English stress), the 10-syllable memory key యమాతారాజభానసలగం explained from scratch, and how to scan any line.
 
 ## Laghu and guru
 | Syllable | Weight | Examples |
@@ -22,8 +22,11 @@ Split before each vowel, keeping one consonant with it; a conjunct is split so t
 - कुरुक्षेत्रे → कु · रुक् · षे · त्रे (L G G G)
 - पद्मनाभम् → पद् · म · ना · भम् (G L G G)
 
-## The eight gaṇas
-Three-syllable groups (gaṇas) name every pattern. The mnemonic **య మా తా రా జ భా న స ల గం** (यमाताराजभानसलगम्) contains all of them: take any letter and the two after it.
+## The eight gaṇas — and how the 10-syllable memory key works
+To name any three-syllable beat pattern (like 1-2-2 or 2-1-2), Indian prosody uses one ingenious 10-syllable nonsense word: **య మా తా రా జ భా న స ల గం** (यमाताराजभानसलगम्).
+Even if you have never seen it before, watch how it works: write **।** (1 beat) under its short syllables and **ऽ** (2 beats) under its long/nasal syllables:
+- **य** (।) **मा** (ऽ) **ता** (ऽ) **रा** (ऽ) **ज** (।) **भा** (ऽ) **न** (।) **स** (।) **ल** (।) **गं** (ऽ)
+Now pick **any** of the first eight letters to name a group, and read **that syllable plus the next two** — every single one of the 8 possible three-syllable patterns appears automatically!
 
 | Gaṇa | Pattern | From the mnemonic | Telugu name |
 |---|---|---|---|
@@ -47,7 +50,9 @@ Three-syllable groups (gaṇas) name every pattern. The mnemonic **య మా �
 | अक्षरछन्दस् (syllable count, partly free) | number of syllables, with rules at a few positions | अनुष्टुभ् (8), त्रिष्टुभ् (11), जगती (12) |
 | मात्रावृत्त / जाति (by mātrās) | total mātrās per pāda | आर्या, भज गोविन्दम् (16 mātrās) |
 
-Telugu poetry uses all three: వృత్తాలు (ఉత్పలమాల, చంపకమాల, శార్దూలం, మత్తేభం), జాతులు (కందం), and ఉపజాతులు (తేటగీతి, ఆటవెలది, సీసం).
+Telugu poetry uses all three kinds (e.g. fixed-gaṇa metres like ఉత్పలమాల, చంపకమాల, శార్దూలం, మత్తేభం; beat metres like కందం, తేటగీతి, ఆటవెలది).
+
+> [english] Classical feet in English prosody vs Sanskrit gaṇas :: If you learned poetry terms like *iamb* or *dactyl* in English class, remember one crucial difference: English feet count **loud vs soft stress** (*da-DUM*), whereas Sanskrit gaṇas count **time duration** (*1 beat vs 2 beats*, just like Greek and Latin poetry!). By beat pattern, **भ** (ऽ । ।) matches a classical *dactyl* (*long-short-short*), **स** (। । ऽ) an *anapaest* (*short-short-long*), **र** (ऽ । ऽ) a *cretic*, and **म** (ऽ ऽ ऽ) a *molossus*.
 
 ## Scanning a line, step by step
 @literal

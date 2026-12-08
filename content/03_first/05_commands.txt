@@ -10,7 +10,9 @@
 
 > [memory] Drop -సి for a command :: The 2nd singular imperative is just the stem: पठसि → पठ, गच्छसि → गच्छ, वदसि → वद. "You read" → "Read!" The plural is the present with ः dropped: पठथ → पठत (with त). Chant: पठतु पठताम् पठन्तु · पठ पठतम् पठत · पठानि पठाव पठाम.
 
-> [telugu] విధ్యర్థకం :: Telugu చదువు (to one), చదవండి (to many / politely), చదువుదాం (let's). Sanskrit: पठ, पठत, पठाम. For polite "please read", use the 3rd person with भवान्: भवान् पठतु = మీరు చదవండి.
+> [telugu] Commands in spoken Telugu :: Spoken Telugu says చదువు (to one friend), చదవండి (to many, or politely to one elder), చదువుదాం ("let's read"). Sanskrit: पठ, पठत, पठाम. For polite "please read" to one person, use the 3rd person with भवान् / भवती: भवान् पठतु = మీరు చదవండి.
+
+> [english] Mapping all three rows of लोट् to English :: English only has a bare imperative for "you" (*"Read!"* = **पठ / पठत**). For the other rows, English uses **"let"** or **"may"**: Row 1 (**पठतु / पठन्तु**) = *"Let him read / May they read"* (as in अस्तु *"Let it be / Amen"* and सर्वे भवन्तु सुखिनः *"May all be happy"*); Row 3 (**पठानि / पठाम**) = *"Let me read / Let's read"*.
 
 ## Commands you will use
 | To a friend | Politely (भवान्) | Telugu |

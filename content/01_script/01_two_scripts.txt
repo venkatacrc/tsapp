@@ -4,7 +4,12 @@
 ## అక్క చెల్లెళ్ళు · Sister scripts
 Both scripts come from the Brāhmī script of Aśoka's inscriptions (3rd century BCE). Telugu-Kannada grew in the south, Nāgarī in the north. The **alphabet** (వర్ణమాల) is the same: vowels first, then consonants grouped by where they are pronounced, from the throat to the lips. Even Unicode encodes them in the same order, which is why this app can turn any Devanagari text into Telugu script exactly.
 
-> [telugu] మీరు ఇప్పటికే నేర్చినది :: The అ ఆ ఇ ఈ… క ఖ గ ఘ ఙ… order you learnt in school is Pāṇini's order. The గుణింతం (క కా కి కీ…) and ఒత్తులు (క్క, క్ష…) work the same way in Devanagari; only the shapes differ.
+> [telugu] మీరు ఇప్పటికే చదివేది :: The అ ఆ ఇ ఈ… క ఖ గ ఘ ఙ… alphabet order is Pāṇini's phonetic order. Three Telugu script ideas carry straight over into Devanagari:
+> **గుణింతం** = attaching vowel signs to a consonant (క, కా, కి, కీ, కు, కూ…).
+> **పొల్లు** = silencing a consonant's built-in "అ" sound with a top mark (క్, త్, మ్ — like the final *k* in *book*).
+> **ఒత్తులు** = stacking two consonants together without a vowel between them (క్క in అక్క, ప్ర in ప్రేమ, క్ష in అక్షరం).
+
+> [english] Built-in "a" vs English letters :: In English, the letter *k* has no vowel — you must write *ka* to say క. In both Telugu and Devanagari, every consonant letter comes with a **built-in short "a"**: क = క = *ka*, र = ర = *ra*, म = మ = *ma*. So राम = రా + మ = *rā-ma* (not *rām*!). To remove that built-in *a* at the end of a word, Devanagari adds a small diagonal stroke underneath (**हलन्त्**, ्), just like Telugu's పొల్లు (్): वाक् = వాక్ = *vāk*.
 
 ## The five differences
 @literal

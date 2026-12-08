@@ -12,7 +12,7 @@ unit folder is one lesson, ordered by its numeric prefix. The lesson markup:
     Plain paragraphs (blank line ends one). **bold**, *italic*. [[x]] keeps x in its script.
     - list item / 1. numbered item
     | table | header |  then  |---|---|  then rows
-    > [memory|telugu|compare|sutra|warning|note] Title :: text      (more lines start with >)
+    > [memory|telugu|english|compare|sutra|warning|note] Title :: text      (more lines start with >)
     @nocards / @literal                   (modifiers for the next block)
     @ex gita:2:47 ... @end                (worked sentence or verse; see parse_example)
     @quiz ... @end                        (q: / * right / - wrong / why:)
@@ -39,7 +39,7 @@ OUTPUTS = [
 ]
 DEFAULT_DECK = os.path.join(os.path.dirname(ROOT), 'sloka_words', 'app', 'Sources', 'SlokaWords',
                             'Resources', 'words.json')
-TIP_KINDS = {'memory', 'telugu', 'compare', 'sutra', 'warning', 'note'}
+TIP_KINDS = {'memory', 'telugu', 'english', 'compare', 'sutra', 'warning', 'note'}
 NUMERALS = re.compile(r'\s*॥\s*[०-९0-9]+\s*॥\s*$')
 MIXED_SCRIPT = re.compile(r'\S*(?:[\u0900-\u097F][\u0C00-\u0C7F]|[\u0C00-\u0C7F][\u0900-\u097F])\S*')
 

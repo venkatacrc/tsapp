@@ -17,6 +17,8 @@ In Telugu the object takes -ని / -ను (or nothing for things): రామ�
 
 > [memory] -म् for the object, almost always :: Masculine अ-stems: -अः → -अम्. Feminine आ-stems: -आ → -आम्. ई-stems: -ई → -ईम्. इ/उ-stems: -इम्, -उम्. Neuter: the object form is the same as the subject form (फलम्, जलम्). Later units fill in the rest; for now, "-म् = ని/ను".
 
+> [english] Why -म् feels familiar: English hi*m*, who*m*, the*m* :: That **-म्** at the end of **रामम्**, **तम्** ("him") and **कम्** ("whom") is the exact same Indo-European object ending *-m* preserved in English *hi**m**, who**m**, the**m***! And in the question table below, notice how Sanskrit **क-** (*k-*) matches English **wh-** (*कः = who, किम् = what, कुत्र = where, कदा = when*) while **त-** matches English **th-** (*तत् = that, तत्र = there, तदा = then, तथा = thus*).
+
 > [warning] Telugu -కి and -కు objects :: గురువుకు నమస్కరిస్తాడు and ఊరికి వెళ్తాడు use -కు/-కి in Telugu but the **accusative** in Sanskrit: गुरुं नमति, ग्रामं गच्छति. Ask "what does the verb act on or go to?" and use -म्.
 
 ## Question words and their answers
@@ -51,7 +53,7 @@ te: మీరు ఎక్కడికి వెళ్తున్నారు? 
 en: Where are you going? I am going to the temple. Why? To see God.
 w: कुत्र = ఎక్కడికి; देवालयम् = గుడికి (ద్వితీయా); किमर्थम् = ఎందుకు; देवम् = దేవుని; द्रष्टुम् = చూడటానికి (तुमुन्)
 note: देवालयं गच्छामि: the goal of motion is accusative, not dative.
-note: द्रष्टुम् is the infinitive (తుమున్నర్థకం) of दृश्: "to see".
+note: द्रष्टुम् is the "to do" infinitive (-तुम्) of दृश्: "to see / in order to see" (spoken Telugu చూడటానికి).
 @end
 
 @ex

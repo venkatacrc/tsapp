@@ -57,6 +57,8 @@ Two sets of suffixes:
 
 > [telugu] జ్యేష్ఠ, కనిష్ఠ, శ్రేష్ఠ, గరిష్ఠ :: Telugu has the superlatives: జ్యేష్ఠుడు (eldest), కనిష్ఠుడు (youngest), శ్రేష్ఠుడు (best), గరిష్ఠ (maximum), కనిష్ఠ (minimum). Their comparatives ज्यायान्, कनीयान्, श्रेयान्, गरीयान् are new to you, and very common in the Gītā.
 
+> [english] Sanskrit *-तर / -तम* and *-ईयस् / -इष्ठ* = English *-er / -est* :: Sanskrit's two comparison pairs map directly onto English **-er / -est** (and *more / most*): **प्रिय → प्रियतर → प्रियतम** (*dear → dearer → dearest*); **स्वादु → स्वादीयस् → स्वादिष्ठ** (*sweet → sweeter → sweetest* — literally the same Indo-European word and *-ist / -est* suffix!). Where English says *"better **than** Rāma"*, Sanskrit puts Rāma in the **5th case** (रामात् श्रेयान्); where English says *"best **of / among** men"*, Sanskrit uses the **6th or 7th plural** (नराणाम् / नरेषु श्रेष्ठः).
+
 > [memory] "Than" = पञ्चमी :: The thing compared goes into the ablative: रामात् श्रेष्ठः "better than Rāma" (రాముని కంటే). For the superlative "best among", use the genitive or locative plural: पुरुषाणाम् उत्तमः / पुरुषेषु उत्तमः.
 
 The -ईयस् comparatives decline like -वत् in the strong cases: श्रेयान् श्रेयांसौ श्रेयांसः, श्रेयांसम्; weak श्रेयसा, श्रेयसः. Neuter श्रेयः (Gītā 2.7 यच्छ्रेयः स्यात् "what would be better").

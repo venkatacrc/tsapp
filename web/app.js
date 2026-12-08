@@ -374,7 +374,7 @@ function tableNode(b) {
 }
 
 const TIP_LABEL = {
-    memory: '🧠 జ్ఞాపకం', telugu: 'అ తెలుగులో', compare: '⇄ పోలిక', sutra: '📜 సూత్రం', warning: '⚠ జాగ్రత్త', note: 'ℹ︎ గమనిక',
+    memory: '🧠 జ్ఞాపకం', telugu: 'అ తెలుగులో', english: 'A English', compare: '⇄ పోలిక', sutra: '📜 సూత్రం', warning: '⚠ జాగ్రత్త', note: 'ℹ︎ గమనిక',
 };
 
 function tipNode(b) {

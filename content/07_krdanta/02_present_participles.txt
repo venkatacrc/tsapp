@@ -13,6 +13,8 @@
 
 > [compare] Telugu -తూ and -తున్న :: వెళ్తూ (adverbial: while going) and వెళ్తున్న (adjectival: who is going) are both गच्छन्. Sanskrit makes no such split: गच्छन् agrees with its noun and can do both jobs. गच्छन् रामः "వెళ్తున్న రాముడు"; रामः गच्छन् गायति "రాముడు వెళ్తూ పాడుతాడు".
 
+> [english] Which English "-ing" is शतृ / शानच्? :: Use **गच्छन् / लभमानः** ONLY when English *-ing* describes someone **in the middle of doing an action** — either as an adjective (*"the **running** boy"*, *"weapons **being wielded***" = क्रियमाणानि) or simultaneously (*"He walks **singing***" = गायन् गच्छति). Do NOT use it for *"He **is** singing"* (plain present **गायति**), *"After **singing**, he left"* (absolutive **गीत्वा**), or *"Singing is joyful"* (verbal noun **गानम्**).
+
 ## Declension of गच्छत्
 Strong stem गच्छन्त् in the first five forms (masc.), weak stem गच्छत् elsewhere:
 

@@ -137,6 +137,7 @@ struct TipView: View {
         switch block.kind {
         case "memory": ("🧠 జ్ఞాపకం", .purple)
         case "telugu": ("అ తెలుగులో", .saffron)
+        case "english": ("A English", .green)
         case "compare": ("⇄ పోలిక", .blue)
         case "sutra": ("📜 సూత్రం", .brown)
         case "warning": ("⚠ జాగ్రత్త", .red)

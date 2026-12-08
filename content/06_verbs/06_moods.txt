@@ -79,6 +79,8 @@ Other athematic optatives: कुर्यात् (कृ), दद्यात
 
 > [memory] The optative is the "ఏ" mood :: भवेत्, गच्छेत्, लभेत: an ए after the stem. Telugu -ఆలి / -వలెను (should), -ఏమో (might), -ఇతే … -తుంది (if … would): all of these are विधिलिङ् territory.
 
+> [english] Six English modal verbs = one Sanskrit विधिलिङ् :: Where English has a whole shelf of modal helper verbs — **should, ought to, may, might, could, would** — Sanskrit uses **विधिलिङ्** for all of them! Context picks the English modal: in a moral rule (**सत्यं ब्रूयात्**), translate *"one **should** speak the truth"*; in a polite request (**भवान् भुञ्जीत**), *"would you please dine"*; in an *"if"* sentence (**यदि हन्युः … भवेत्**), *"if they **were to** kill … it **would** be"*.
+
 ### Six uses of the optative (3.3.161 and after)
 | Use | Sanskrit | Telugu |
 |---|---|---|

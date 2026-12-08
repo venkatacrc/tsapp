@@ -1,2 +1,2 @@
 @title సంస్కృత సోపానం · Sanskrit Sopanam
-@summary A complete Sanskrit course for Telugu speakers: from the alphabet you already know, through every part of Sanskrit grammar mapped to Telugu grammar, to the Bhagavad Gītā, the Viṣṇu Sahasranāmam and the great stotras.
+@summary A complete Sanskrit course for Telugu speakers — no Telugu grammar background assumed: from the alphabet you already read, through every part of Sanskrit grammar mapped to everyday spoken Telugu and English, to the Bhagavad Gītā, the Viṣṇu Sahasranāmam and the great stotras.

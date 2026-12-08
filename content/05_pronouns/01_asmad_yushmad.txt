@@ -6,26 +6,28 @@
 |---|---|---|---|---|
 | 1 | अहम् | आवाम् | वयम् | నేను / మేము |
 | 2 | माम् (मा) | आवाम् (नौ) | अस्मान् (नः) | నన్ను / మమ్ము |
-| 3 | मया | आवाभ्याम् | अस्माभिः | నాచేత / మాచేత |
+| 3 | मया | आवाभ्याम् | अस्माभिः | నాతో / నాచేత · మాతో / మాచేత |
 | 4 | मह्यम् (मे) | आवाभ्याम् (नौ) | अस्मभ्यम् (नः) | నాకు / మాకు |
 | 5 | मत् (मत्तः) | आवाभ्याम् | अस्मत् | నా నుండి / మా నుండి |
 | 6 | मम (मे) | आवयोः (नौ) | अस्माकम् (नः) | నా / మా |
-| 7 | मयि | आवयोः | अस्मासु | నాయందు / మాయందు |
+| 7 | मयि | आवयोः | अस्मासु | నాలో (నాయందు) / మాలో (మాయందు) |
 
 ## युष्मद् (you)
 | విభక్తి | ఏకవచనం | ద్వివచనం | బహువచనం | తెలుగు (ఏక / బహు) |
 |---|---|---|---|---|
 | 1 | त्वम् | युवाम् | यूयम् | నువ్వు / మీరు |
 | 2 | त्वाम् (त्वा) | युवाम् (वाम्) | युष्मान् (वः) | నిన్ను / మిమ్ము |
-| 3 | त्वया | युवाभ्याम् | युष्माभिः | నీచేత / మీచేత |
+| 3 | त्वया | युवाभ्याम् | युष्माभिः | నీతో / నీచేత · మీతో / మీచేత |
 | 4 | तुभ्यम् (ते) | युवाभ्याम् (वाम्) | युष्मभ्यम् (वः) | నీకు / మీకు |
 | 5 | त्वत् (त्वत्तः) | युवाभ्याम् | युष्मत् | నీ నుండి / మీ నుండి |
 | 6 | तव (ते) | युवयोः (वाम्) | युष्माकम् (वः) | నీ / మీ |
-| 7 | त्वयि | युवयोः | युष्मासु | నీయందు / మీయందు |
+| 7 | त्वयि | युवयोः | युष्मासु | నీలో (నీయందు) / మీలో (మీయందు) |
 
 > [memory] म for me, त्व for you; अस्म for us, युष्म for you all :: The singular forms start with म / त्व: माम् मया मह्यम् मत् मम मयि · त्वाम् त्वया तुभ्यम् त्वत् तव त्वयि. The plural with अस्म / युष्म: अस्मान् अस्माभिः अस्मभ्यम् अस्मत् अस्माकम् अस्मासु. Chant both columns together: మామ్-త్వామ్, మయా-త్వయా, మహ్యమ్-తుభ్యమ్, మత్-త్వత్, మమ-తవ, మయి-త్వయి.
 
-> [compare] No gender, as in Telugu :: నేను, నువ్వు have no gender in Telugu, and अहम्, त्वम् have none in Sanskrit. A man and a woman both say अहम्. Gender shows only on the adjective or participle: अहं गतवान् / गतवती.
+> [compare] No gender, as in Telugu and English :: నేను / *I* and నువ్వు / *you* have no gender in Telugu or English, and अहम्, त्वम् have none in Sanskrit. A man and a woman both say अहम्. Gender shows only on the adjective or participle: अहं गतवान् / गतवती.
+
+> [english] *I / me / my* and *thou / thee / thy* are cousins of अहम् and त्वम् :: Notice why English suddenly switches from **I** (subject) to **me / my** (object / owner) and from **we** to **us**: Sanskrit does the exact same stem switch from **अहम्** to **माम् (मा) / मम (मे)** and from **वयम्** to **अस्मान्** (*us* ← *asm-*)! Older English **thou / thee / thy** is likewise the exact cousin of **त्वम् / त्वा / ते** (as in नमस्ते = नमः + ते *"salutations to thee"*).
 
 ## The short (enclitic) forms
 The short forms in brackets cannot start a sentence or a verse quarter, and cannot follow च, वा, एव, ह directly in strict usage. They are everywhere in verse because they are short:

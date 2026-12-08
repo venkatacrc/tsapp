@@ -34,6 +34,8 @@ Root + **णिच्** (= अय) with strengthening, then the class-1 endings 
 
 > [compare] Telugu -ఇంచు / -పించు is the same idea :: చేయు → చేయించు, చదువు → చదివించు, తిను → తినిపించు, చూచు → చూపించు. Telugu even uses the Sanskrit causative stems as loans: బోధించు (बोधय), స్థాపించు (स्थापय), దర్శించు (दर्शय), భావించు (भावय), పాలించు (पालय). Telugu verbs in -ఇంచు often hide a Sanskrit causative.
 
+> [english] English *fall → fell, sit → set, rise → raise* = Sanskrit णिच् :: English still preserves a handful of old Indo-European vowel-shift causatives: a tree *falls* (**पतति**), a woodcutter *fells* it (**पातयति**, "makes it fall"); a child *sits* (**सीदति**), a mother *sets* it down (**सादयति**); smoke *rises*, you *raise* your hand! Where English has to use helper verbs (*"make him do, have it built, cause to revolve"*), Sanskrit turns ANY root into a single causative verb with **-अय-** (**कारयति, भ्रामयति**). And **नामधातु** (verbs from nouns: नमस्यति *"bows"*, शब्दायते *"sounds"*) works just like English turning nouns into verbs (*to water, to crown, to echo*).
+
 ### Who does what: cases with the causative
 The original agent (the one made to act) goes into:
 - the **2nd case** with verbs of going, knowing, eating, speaking / learning, and intransitive verbs (1.4.52): गुरुः शिष्यं वेदम् अध्यापयति "గురువు శిష్యునికి వేదం నేర్పుతాడు"; माता बालं ग्रामं गमयति "తల్లి పిల్లవాణ్ణి ఊరికి పంపుతుంది"; माता बालम् अन्नं भोजयति.

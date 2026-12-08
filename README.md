@@ -1,6 +1,6 @@
 # సంస్కృత సోపానం · Sanskrit Sopanam
 
-A complete Sanskrit course for native Telugu speakers. It starts from the letters, using the Telugu script you already read, then builds a bridge from Telugu grammar to Sanskrit grammar. From there it teaches every part of Classical Sanskrit grammar, and ends with graded readings: everyday sentences, subhāṣitas, the daily prayers, the Bhagavad Gītā, the Viṣṇu Sahasranāmam, the great stotras and Bhaja Govindam.
+A complete Sanskrit course for native Telugu speakers — with **no formal Telugu grammar background required**. It starts from the letters, using the Telugu script you already read, then builds a two-plank bridge from **everyday spoken Telugu** and **English** to Sanskrit grammar. From there it teaches every part of Classical Sanskrit grammar, and ends with graded readings: everyday sentences, subhāṣitas, the daily prayers, the Bhagavad Gītā, the Viṣṇu Sahasranāmam, the great stotras and Bhaja Govindam.
 
 The same course runs in two apps:
 
@@ -15,7 +15,7 @@ Both apps read one file, `course.json`, which is compiled from the plain-text le
 |---|---|
 | 0 | How to use the course; the Sanskrit you already know through Telugu |
 | 1 | Script and sounds: Telugu ↔ Devanagari ↔ IAST, pronunciation, syllable weight, Māheśvara sūtras |
-| 2 | The Telugu–Sanskrit bridge: genders, cases, verbs, sentences; what only Telugu has and what only Sanskrit has |
+| 2 | The Telugu & English–Sanskrit bridge: genders, cases, verbs, sentences; Telugu-only and Sanskrit-only features; mapping English rules to Sanskrit |
 | 3 | First sentences: greetings, daily routine, commands, past and future, dialogues |
 | 4 | Nouns: every declension class, irregular nouns, adjectives |
 | 5 | Pronouns and numbers |
@@ -33,7 +33,7 @@ Every lesson includes the following:
 
 - tables
 - worked verses with word split, prose order and word-by-word Telugu meanings
-- Telugu comparisons
+- spoken-Telugu and English grammar comparisons
 - memory aids
 - a quiz
 
@@ -93,7 +93,7 @@ A paragraph with **bold** and *italic*.
 |---|---|
 | row | row |
 
-> [memory] Title :: The memory aid. Kinds: memory, telugu, compare, sutra, warning, note.
+> [memory] Title :: The memory aid. Kinds: memory, telugu, english, compare, sutra, warning, note.
 
 @nocards
 | A table that should not become flash cards |

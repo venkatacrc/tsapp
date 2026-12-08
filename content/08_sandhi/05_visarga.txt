@@ -23,7 +23,7 @@ Look at (1) the vowel before ः, (2) the sound after it.
 
 > [memory] Three questions :: (1) Is the next sound voiceless (क च ट त प, श ष स)? Then a sibilant of that row (or ः before क / प). (2) Is it voiced, and is the vowel before ः अ or आ? Then अः → ओ (अ before अ: ओऽ; other vowels: अ + gap), आः → आ + gap. (3) Voiced, after any other vowel? Then र्.
 
-> [compare] Telugu school examples :: మనః + రథం → మనోరథం (అః + voiced); నిః + చలం → నిశ్చలం (+ చ); దుః + ఆచారం → దురాచారం (ఉః + vowel → ర్); అంతః + ఆత్మ → అంతరాత్మ (original ర్); నిః + రోగం → నీరోగం (double ర్); పునః + జన్మ → పునర్జన్మ (original ర్); తపః + వనం → తపోవనం (అః + voiced).
+> [compare] Everyday Telugu words that already teach every visarga rule :: You already use all of these in ordinary Telugu: మనః + రథం → **మనోరథం** (అః + soft consonant → ఓ); నిః + చలం → **నిశ్చలం** (+ చ → శ్); దుః + ఆచారం → **దురాచారం** (ఉః + vowel → ర్); అంతః + ఆత్మ → **అంతరాత్మ** (original ర్); నిః + రోగం → **నీరోగం** (ర్ drops before ర, vowel lengthens); పునః + జన్మ → **పునర్జన్మ** (original ర్); తపః + వనం → **తపోవనం** (అః + soft → ఓ).
 
 ## Words with an original र्
 These behave like "other vowel + ः" even after अ: the र् returns before vowels and voiced consonants (8.2.70 and after):

@@ -50,6 +50,10 @@ The agent of a gerundive is in the **3rd** or **6th** case (कृत्या�
 
 > [compare] Telugu -వలెను / -ఆలి :: Telugu నేను చేయాలి is active; Sanskrit मया कर्तव्यम् is passive: "by me (it is) to be done". Translating to Telugu, turn it active again.
 
+> [english] English *"to be done / must be done"* and *-able / -ible* :: Sanskrit gerundives cover two everyday English patterns at once:
+> 1. **Obligation (*"is to be done / must be done"*):** **मया कर्तव्यम्** = *"It is to be done by me"* (= *"I must do it"*). Compare Latin/English **agenda** ("things to be done" = **कर्तव्यानि**) and **memoranda** ("things to be remembered" = **स्मरणीयानि**)!
+> 2. **Possibility or worthiness (*-able / -ible*):** **दृश्यः** = *visible*, **अदृश्यः** = *invisible*, **श्रवणीयः** = *worth hearing*, **अचिन्त्यः** = *unthinkable / inconceivable*, **अच्छेद्यः** = *uncuttable / indivisible*.
+
 ## Meanings beyond "should"
 | Sense | Example |
 |---|---|

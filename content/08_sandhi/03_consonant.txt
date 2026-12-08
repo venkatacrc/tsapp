@@ -24,6 +24,10 @@ At the end of a word (before a pause), only these consonants are allowed (8.2.23
 
 > [compare] Telugu గసడదవాదేశ goes the other way round :: Telugu voices the **next** word's first consonant (వాడు + కొట్టె → వాడు గొట్టె). Sanskrit voices the **previous** word's last consonant (वाक् + ईशः → वागीशः). Both are about voicing at a boundary.
 
+> [english] English voicing (*leaf → leaves*) and palatal pull (*gotcha, nature*) ::
+> • **Voicing (जश्त्व):** Just as English softens voiceless *f* to voiced *v* between voiced sounds (*lea**f** → lea**v**es, wi**f**e → wi**v**es*) and pronounces plural *-s* as *-z* after voiced sounds (*dog**s***), Sanskrit softens final **क् ट् त् प्** to **ग् ड् द् ब्** before any vowel or voiced consonant (**जगत् + ईशः → जगदीशः**).
+> • **Palatal & lateral assimilation (श्चुत्व, तोर्लि):** English *in + legal → **il**legal* is the exact twin of **उत् + लासः → उल्लासः** (`त् + ल् → ल्ल्`), and English *got you → gotcha / educate* (*t/d* pulled to palatal *ch/j*) mirrors **सत् + चित् → सच्चित्** and **सत् + जनः → सज्जनः**!
+
 ## Step 3: assimilation to palatals and retroflexes
 | Rule | Sūtra | Change | Examples |
 |---|---|---|---|

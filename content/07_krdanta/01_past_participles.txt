@@ -9,6 +9,8 @@
 
 > [memory] क्तवतु = क्त + वत् :: Learn the क्त form; the active is the same plus -वत्: कृत → कृतवान्, गत → गतवान्, उक्त → उक्तवान्, दृष्ट → दृष्टवान्. One stem, two participles.
 
+> [english] Sanskrit *-त* and *-न* = English *-ed / -t* and *-en* :: Compare English past participles: some end in **-t / -ed** (*buil**t**, kep**t**, walk**ed***) and others in **-en / -n** (*brok**en**, tor**n**, know**n***). Sanskrit's **क्त** suffix splits into the exact same two Indo-European cousins: **-त** (**कृत** *done*, **युक्त** *yoked*) and **-न** (**भिन्न** *broken/split*, **जीर्ण** *worn/torn*, **पूर्ण** *filled/full*)! Used alone as a main verb, **तेन पुस्तकं पठितम्** is passive (*"The book was read by him"*), while **सः पुस्तकं पठितवान्** is active (*"He read / has read the book"*).
+
 ## Which suffix shape
 | Shape | When | Examples |
 |---|---|---|

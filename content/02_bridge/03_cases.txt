@@ -1,23 +1,41 @@
 @title విభక్తులు · Cases: Telugu ప్రత్యయాలు and Sanskrit सुप्
-@summary Both languages count eight cases with the same names, because Telugu grammarians took the names from Sanskrit. The Bālavyākaraṇam suffixes set against the Sanskrit endings, and the places where the two disagree.
+@summary What a grammatical "case" actually is — shown first through English pronouns (*he / him / his*) and everyday spoken Telugu (రాముడు, రాముడిని, రాముడితో…), then mapped to Sanskrit's eight cases, plus a decoder for old textbook Telugu suffixes and the mismatches to watch out for.
 
-## The Bālavyākaraṇam table
-You learnt this verse-like list at school. Each line is one విభక్తి and its Telugu suffixes (ప్రత్యయాలు):
+## What is a "case" (విభక్తి)? Start from English and spoken Telugu
+If you forgot school విభక్తి tables, good news: you already use cases every day in both **English** and **spoken Telugu**!
+- Look at English **he → him → his** (or *I → me → my*, *who → whom → whose*): the word changes shape depending on whether he is the **doer** (*"**He** saw me"*), the **object** (*"I saw **him**"*), or the **owner** (*"**his** book"*). For ordinary nouns English stopped changing the ending and puts little prepositions in front instead: ***with** Rāma, **for** Rāma, **from** Rāma, **of** Rāma, **in** Rāma*.
+- In **everyday spoken Telugu**, you put those exact meanings at the **end** of the noun: రాము**డు**, రాము**డిని**, రాము**డితో**, రాము**డి కోసం**, రాము**డి నుండి**, రాము**డి** పుస్తకం, రాము**డిలో**, **రామా!**
+- **Sanskrit** does the exact same thing as spoken Telugu — one ending per role — numbered simply **1st through 7th**, plus **calling out (Vocative)**:
 
-| విభక్తి | Telugu ప్రత్యయాలు | Sanskrit ending (राम) | Main meaning |
+| Case (విభక్తి) | English role / preposition | Everyday spoken Telugu | Sanskrit (राम) |
 |---|---|---|---|
-| ప్రథమా | డు, ము, వు, లు | रामः | subject (కర్త), naming |
-| ద్వితీయా | నిన్, నున్, లన్, గూర్చి, గుఱించి | रामम् | object (కర్మ), goal of motion, "about" |
-| తృతీయా | చేతన్, చేన్, తోడన్, తోన్ | रामेण | instrument, agent of passive, "with" |
-| చతుర్థీ | కొఱకున్, కై | रामाय | recipient, purpose: "for, to" |
-| పంచమీ | వలనన్, కంటెన్, పట్టి | रामात् | source: "from", comparison "than", cause |
-| షష్ఠీ | కిన్, కున్, యొక్క, లోన్, లోపలన్ | रामस्य | possession "of", relation |
-| సప్తమీ | అందున్, నన్ | रामे | place, time: "in, on, at, among" |
-| సంబోధన | ఓ, ఓరి, ఓయి, ఓసి | हे राम | calling |
+| 1. प्रथमा (Nominative) | Subject (doer): *he*, *Rāma [goes]* | రాముడు (వచ్చాడు) | रामः |
+| 2. द्वितीया (Accusative) | Direct object (*him*) & destination (*to* a place) | రాముడిని (చూశాను), ఊరికి (వెళ్ళాను) | रामम्, ग्रामम् |
+| 3. तृतीया (Instrumental) | *"with"* (a tool / person), *"by"* (doer in passive) | కత్తి**తో**, రాముడి**తో**, రాముడి **చేత** | खड्गेन, रामेण |
+| 4. चतुर्थी (Dative) | *"to"* (a recipient), *"for"* (purpose) | రాముడి**కి** (ఇచ్చాను), రాముడి **కోసం** | रामाय |
+| 5. पञ्चमी (Ablative) | *"from"* (source), *"than"*, *"because of"* | రాముడి **నుండి**, రాముడి **కంటే**, భయం **వల్ల** | रामात्, भयात् |
+| 6. षष्ठी (Genitive) | *"of"* / *-'s* (*his*, possession, relation) | రాము**డి** (పుస్తకం) | रामस्य |
+| 7. सप्तमी (Locative) | *"in, on, at, among"* (place, time, topic) | అడవి**లో**, రాముడి**లో**, ఉదయా**న** | वने, रामे |
+| 8. सम्बोधन (Vocative) | Direct address: *"O Rāma! / Hey Rāma!"* | **రామా!** / ఓ రామా! | हे राम |
 
-> [memory] డుముపులు ప్రథమ… :: Chant the Telugu list as you learnt it — డుముపులు ప్రథమ, నిన్ నున్ లన్ గూర్చి గుఱించి ద్వితీయ, చేతన్ చేన్ తోడన్ తోన్ తృతీయ, కొఱకున్ కై చతుర్థి, వలనన్ కంటెన్ పట్టి పంచమి, కిన్ కున్ యొక్క లోన్ లోపలన్ షష్ఠి, అందున్ నన్ సప్తమి, ఓ ఓరి ఓయి ఓసి సంబోధన — and after each line say the Sanskrit form: रामः, रामम्, रामेण, रामाय, रामात्, रामस्य, रामे, हे राम.
+> [english] English pronouns + prepositions = all 8 cases :: Think of the eight cases through one English sentence: **"(8) Hey friend! (1) Rāma, coming (5) from the forest (3) with a bow, gives (6) the king's ring (2) [object] (4) to Sītā (7) in the palace."** Every prepositional phrase in English (*from X, with X, to X, of X, in X*) becomes a single Sanskrit word with a case ending!
 
-> [telugu] Why the names are the same :: Telugu grammarians (Nannaya, then Chinnaya Sūri) described Telugu with the Sanskrit framework, so they kept the Sanskrit names and numbers: ప్రథమా = प्रथमा ("first"), ద్వితీయా = द्वितीया ("second")… The cases **mean** mostly the same things, which is a great help.
+## Decoding old textbook Telugu suffixes (if you meet them in books)
+Telugu commentaries on the Gītā often print formal *Bālavyākaraṇam* suffixes instead of everyday spoken Telugu. You never need to recite them, just recognise what each old suffix means in modern speech:
+
+@nocards
+| విభక్తి | Old textbook suffixes | Plain spoken Telugu today |
+|---|---|---|
+| ప్రథమా (1) | డు, ము, వు, లు | రాము**డు**, వన**ం**, గురు**వు**, పిల్ల**లు** (the plain dictionary word) |
+| ద్వితీయా (2) | నిన్, నున్, లన్, గూర్చి, గురించి | **-ని / -ను** (రాముడిని, సీతను), **గురించి** ("about") |
+| తృతీయా (3) | చేతన్, చేన్, తోడన్, తోన్ | **-తో** ("with"), **-చేత** ("by") |
+| చతుర్థీ (4) | కొఱకున్, కై | **-కోసం** ("for"), **-కి / -కు** (when giving *to* someone) |
+| పంచమీ (5) | వలనన్, కంటెన్, పట్టి | **-నుండి** ("from"), **-వల్ల** ("because of"), **-కంటే** ("than") |
+| షష్ఠీ (6) | కిన్, కున్, యొక్క, లోన్, లోపలన్ | **రాముడి / సీత** ("Rāma's / Sītā's" — spoken Telugu drops యొక్క!) |
+| సప్తమీ (7) | అందున్, నన్ | **-లో** ("in": కర్మయందు = కర్మలో, ఇంటిన = ఇంట్లో) |
+| సంబోధన (8) | ఓ, ఓరి, ఓయి, ఓసి | **ఓ రామా! / రామా!** (calling someone) |
+
+> [telugu] Why the names प्रथमा … सप्तमी match :: प्रथमा literally means "First", द्वितीया "Second", तृतीया "Third", चतुर्थी "Fourth", पञ्चमी "Fifth", षष्ठी "Sixth", सप्तमी "Seventh" (the exact same numbers you hear in lunar calendar *tithis*: పాడ్యమి/ప్రథమ, విదియ/ద్వితీయ, తదియ/తృతీయ, చవితి/చతుర్థి, పంచమి, షష్ఠి, సప్తమి!). Telugu grammarians borrowed these seven numbered labels directly from Sanskrit.
 
 ## Sanskrit: one ending = case + number
 Sanskrit has 7 cases + vocative, each in 3 numbers: 21 endings, called **सुप्** after Pāṇini's list.
@@ -42,7 +60,13 @@ The meanings line up well, but not perfectly. These mismatches cause most beginn
 | time "on Monday" | సోమవారం (bare) | सप्तमी | सोमवासरे |
 | subject of passive | -చేత | तृतीया | రామునిచేత చంపబడెను → रामेण हतः |
 
-> [warning] The -కి trap :: Telugu uses -కి / -కు for "to a place", "to a person", "I have", "I like" and "I know". Sanskrit uses four different cases. Ask what -కి really means each time: going somewhere → accusative (వనం గచ్ఛతి); giving to someone → dative (రామాయ దదాతి); having → genitive (మమ అస్తి).
+> [warning] The Telugu -కి / -కు and English "to" traps :: Spoken Telugu uses **-కి / -కు** for *"to a place"*, *"to a person"*, *"I have"* (నాకు ఉంది), *"I like"* (నాకు ఇష్టం) and *"I know"* (నాకు తెలుసు). Likewise, English uses **"to"** for both motion (*"go **to** the forest"*) and giving (*"give **to** Rāma"*). Always ask what the role really is:
+> • **Moving to a place** → **2nd case (Accusative)**: वनं गच्छति ("goes to the forest")
+> • **Giving / bowing to someone** → **4th case (Dative)**: रामाय ददाति, रामाय नमः
+> • **Having ("I have X")** → **6th case (Genitive)**: मम पुस्तकम् अस्ति (literally *"of-me a book is"*)
+> • **Knowing / feeling hungry** → **1st case (Nominative, just like English!)**: अहं जानामि (*"**I** know"*), अहं बुभुक्षितः अस्मि (*"**I** am hungry"*).
+
+> [english] Notice where English beats Telugu as a guide :: Look at *"I know"* (अहं जानामि) and *"I am hungry"* (अहं बुभुक्षितः अस्मि): spoken Telugu says నాకు తెలుసు / నాకు ఆకలి ("to-me"), which tempts you to use मह्यम्. English puts **"I"** as the subject — and Sanskrit agrees with English (**अहम्**, 1st case)! Also watch English **"with"**: a tool uses the 3rd case alone (*"cut with a sword"* = खड्गेन), whereas accompanying a person adds **सह** (*"with Rāma"* = रामेण सह).
 
 > [compare] షష్ఠీ for "among" :: Gītā 10.21 आदित्यानाम् अहं विष्णुः "among the Ādityas I am Viṣṇu" uses the genitive plural, Telugu ఆదిత్యులలో. Sanskrit uses षष्ठी or सप्तमी for "the best among" (निर्धारण): नराणां च नराधिपम् "and among men, the king" (10.27).
 
@@ -90,11 +114,11 @@ q: "రాముడు అడవికి వెళ్ళెను" — what cas
 - Locative: वने
 why: The goal of a motion verb is accusative: वनं गच्छति.
 
-q: Which Telugu suffixes belong to the తృతీయా?
-* చేతన్, చేన్, తోడన్, తోన్
-- కొఱకున్, కై
-- వలనన్, కంటెన్, పట్టి
-why: తృతీయా = instrument and agent: रामेण "by / with Rāma".
+q: Which everyday meanings belong to the 3rd case (तृतीया, रामेण)?
+* "with" (an instrument, కత్తితో / చేత) and "by" (the doer in a passive, రాముడి చేత)
+- "for" a purpose (కోసం / కొఱకు)
+- "from" a source or "than" (నుండి / కంటే)
+why: तृतीया marks the tool ("with a sword" = खड्गेन) and the agent ("by Rāma" = रामेण; with सह for "together with Rāma").
 
 q: "రాముని కంటే గొప్పవాడు" uses which Sanskrit case for रामः?
 * पञ्चमी: रामात्

@@ -1,2 +1,2 @@
 @title సమాసాలు · Compounds (समास)
-@summary How Sanskrit fuses words into one: the విగ్రహ వాక్యం you learnt in Telugu school, every type of compound (అవ్యయీభావ, తత్పురుష, కర్మధారయ, ద్విగు, ద్వంద్వ, బహువ్రీహి), and how to unpack the long compounds of the Gītā and the Sahasranāma.
+@summary How Sanskrit joins words into one compound (like English *sunlight, bittersweet, redhead* or Telugu దేవాలయం, తల్లిదండ్రులు): how to unpack any compound into a plain phrase (విగ్రహ వాక్యం), the four compound families, and how to read long compounds in the Gītā and the Sahasranāma.

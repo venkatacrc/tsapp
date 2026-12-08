@@ -1,8 +1,8 @@
 @title చేసి, చేయడానికి · Absolutive and infinitive (क्त्वा, ल्यप्, तुमुन्)
 @summary Telugu చేసి is कृत्वा; Telugu చేయడానికి is कर्तुम्. The two indeclinable verb forms that carry most Sanskrit sentences: their shapes (-त्वा, -य, -त्य, -तुम्), the same-subject rule, chains of absolutives, and the infinitive with इच्छति, शक्नोति, अर्हति and काम.
 
-## The absolutive (పూర్వకాలిక క్రియ)
-"Having done X, (the same person) does Y" (समानकर्तृकयोः पूर्वकाले 3.4.21). It never changes for gender, number or case.
+## The absolutive ("having done X…" — spoken Telugu చేసి, వెళ్ళి)
+"Having done X, (the same person) does Y" (समानकर्तृकयोः पूर्वकाले 3.4.21 — traditional label: పూర్వకాలిక క్రియ, literally "earlier-time action"). It is an indeclinable: its ending never changes for gender, number or case.
 
 | Shape | When | Examples |
 |---|---|---|
@@ -25,13 +25,15 @@
 
 > [warning] Same subject, different case :: The doer of the absolutive is the doer of the main verb, even if that doer is in the 3rd case in a passive: मया गत्वा फलं खादितम् "నేను వెళ్ళి పండు తిన్నాను". Mixing subjects (रामे गत्वा सीता रोदिति) is wrong; use a locative absolute instead (रामे गते सीता रोदिति, lesson 11.4).
 
+> [english] The English "dangling participle" rule is the exact same rule! :: In English grammar, *"Having risen, the boy woke up"* is a famous error (a dangling participle) because it makes *the boy* the one who rose in the sky! Only when the **same person** does both actions can English say *"Having opened the book, she read it"* (**पुस्तकम् उद्घाट्य सा अपठत्**). When two actions have **different** subjects, English says *"The sun having risen, the boy woke up"* — which is Sanskrit's 7th-case absolute (**सूर्ये उदिते**, Lesson 11.4).
+
 ### Repetition and special uses
 - भूत्वा भूत्वा प्रलीयते (8.19) "having come into being again and again, it dissolves": repetition = again and again.
 - Absolutives used as prepositions: आरभ्य "beginning from" (अद्य आरभ्य = ఈరోజు నుండి), उद्दिश्य "with reference to", अधिकृत्य "about", विहाय / मुक्त्वा "except", आदाय "with".
 - णमुल् (-अम्), rare, repeated: स्मारं स्मारम् "remembering again and again".
 
-## The infinitive (తుమున్నంతం)
-Suffix -तुम् / -इतुम्, the same root form as the periphrastic future (कर्ता → कर्तुम्). It is indeclinable.
+## The infinitive ("to do / in order to do" — spoken Telugu చేయడానికి)
+Suffix **-तुम् / -इतुम्** (traditional label: తుమున్నంతం, simply "ending in -तुम्"), built on the same strengthened root stem as the periphrastic future (कर्ता → कर्तुम्). Like English *"to do"*, it never declines.
 
 | Construction | Sanskrit | Telugu |
 |---|---|---|
